@@ -4,17 +4,20 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>1. 뉴비용 게임 소개 | 2026 로아온 윈터 뉴비/복귀 가이드</title>
+    <title>1. 뉴비용 게임 소개 및 팁 | 2026 로아온 윈터 뉴비·복귀 가이드</title>
     <!-- no-flash theme: MUST run before stylesheet so dark readers never see a white flash on navigation -->
-     <!-- 파비콘: 로아 공식 아이콘 -->
-    <link rel="icon" href="https://cdn-lostark.game.onstove.com/2018/obt/assets/images/common/icon/favicon.ico?v=20260918100221">
+     <!-- 파비콘 -->
+    <link rel="icon" href="images/favicon.ico" sizes="48x48">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.webp">
+
 
     <!-- 링크 공유 미리보기 (카카오톡/디스코드/트위터 등) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="1. 뉴비용 게임 소개 | 2026 로아온 윈터 뉴비/복귀 가이드" />
+    <meta property="og:title" content="1. 뉴비용 게임 소개 및 팁 | 2026 로아온 윈터 뉴비·복귀 가이드" />
     <meta property="og:description" content="로스트아크 뉴비·복귀 유저를 위한 2026 윈터 가이드" />
-    <meta property="og:image" content="https://n84jld3qhj.github.io/2026_winter_guide/images/og-image.png" />
-    <meta property="og:url" content="https://n84jld3qhj.github.io/2026_winter_guide/" />
+    <meta property="og:image" content="https://lostark-starter-guide.github.io/images/og-image.webp" />
+    <meta property="og:url" content="https://lostark-starter-guide.github.io/" />
     <meta name="twitter:card" content="summary_large_image" />
     <script>
         (function () {
@@ -25,11 +28,13 @@
             } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
         })();
     </script>
+    <script>try{var d=document.documentElement;if(localStorage.getItem('sideCollapsed')==='1')d.classList.add('side-collapsed');if(localStorage.getItem('evOpen')==='1')d.classList.add('ev-open');var f=parseInt(localStorage.getItem('fs'),10);if(f>=0&&f<=4&&f!==1)d.setAttribute('data-fs',f)}catch(e){}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
     <link rel="stylesheet" href="style.css?v={{BUILD_DATE}}" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="957373b6-706b-4496-b6dc-1b9885507c8c"></script>
 </head>
 
 <body data-page="section">
@@ -44,7 +49,8 @@
             <div class="gnb__header">
         <h1 class="gnb__bi">
             <a href="index.html" class="gnb__bi-link">
-                <img src="images/bi-lostark.png" alt="Lostark">
+                <img class="bi-dark"  src="images/bi-lostark.webp"       alt="Lostark">
+                <img class="bi-light" src="images/bi-lostark-light.webp" alt="" aria-hidden="true">
             </a>
         </h1>
         <button class="drawer-close" id="drawerClose" aria-label="목차 닫기">✕</button>
@@ -53,19 +59,20 @@
                 <span class="search-ico" aria-hidden="true">🔍</span><span class="search-label">검색</span><kbd class="search-kbd">⌘K</kbd>
             </button>
             <div class="spine" aria-label="섹션 0–9">
-                <div class="spine-item"><a class="spine-row" href="section0.html" style="--tier: var(--tier-common)"><span class="spine-badge">00</span><span class="spine-label">2026 윈터 로아온 변경점</span></a></div>
-                <div class="spine-item"><a class="spine-row active" href="section1.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">01</span><span class="spine-label">뉴비용 게임 소개</span></a><div class="spine-subitems"><a class="page-toc-link" href="#게임-소개">게임 소개</a><a class="page-toc-link" href="#쌀먹-되나요">쌀먹 되나요?</a><a class="page-toc-link" href="#직업-소개">직업 소개</a><a class="page-toc-link" href="#전투-시스템-소개">전투 시스템 소개</a><a class="page-toc-link" href="#배럭">배럭</a><a class="page-toc-link" href="#6회-제한">6회 제한</a><a class="page-toc-link" href="#귀속-골드">귀속 골드</a><a class="page-toc-link" href="#레이드-관련-용어">레이드 관련 용어</a></div></div>
-                <div class="spine-item"><a class="spine-row" href="section2.html" style="--tier: var(--tier-rare)"><span class="spine-badge">02</span><span class="spine-label">모베캠 가이드</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section0.html" style="--tier: var(--tier-common)"><span class="spine-badge">00</span><span class="spine-label">윈터 쇼케이스 주요 변경점</span></a></div>
+                <div class="spine-item"><a class="spine-row active" href="section1.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">01</span><span class="spine-label">뉴비용 게임 소개 및 팁</span></a><div class="spine-subitems"><a class="page-toc-link" href="#게임-소개">게임 소개</a><a class="page-toc-link" href="#파티를-꼭-해야하나요">파티를 꼭 해야하나요?</a><a class="page-toc-link" href="#쌀먹-되나요">쌀먹 되나요</a><a class="page-toc-link" href="#돈이-많이-드나요">돈이 많이 드나요</a><a class="page-toc-link" href="#사람들이-질문에-대답을-안해줘요">사람들이 질문에 대답을 안해줘요</a><a class="page-toc-link" href="#서버-선택">서버 선택</a><a class="page-toc-link" href="#길드-가입">길드 가입</a><a class="page-toc-link" href="#직업-소개">직업 소개</a><a class="page-toc-link" href="#전투-시스템-소개">전투 시스템 소개</a><a class="page-toc-link" href="#통합-프리셋">통합 프리셋</a><a class="page-toc-link" href="#추천-스킬-스킬-코드">추천 스킬 / 스킬 코드</a><a class="page-toc-link" href="#아크라시아-투어">아크라시아 투어</a><a class="page-toc-link" href="#맵-이동">맵 이동</a><a class="page-toc-link" href="#배럭">배럭</a><a class="page-toc-link" href="#6회-제한">6회 제한</a><a class="page-toc-link" href="#귀속-골드">귀속 골드</a><a class="page-toc-link" href="#뉴비용-레이드-가이드">뉴비용 레이드 가이드</a></div></div>
+                <div class="spine-item"><a class="spine-row" href="section2.html" style="--tier: var(--tier-rare)"><span class="spine-badge">02</span><span class="spine-label">아크 부스터</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section3.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">03</span><span class="spine-label">과금 요소</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section4.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">04</span><span class="spine-label">공식 게임 가이드</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section5.html" style="--tier: var(--tier-relic)"><span class="spine-badge">05</span><span class="spine-label">인게임 설정</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section6.html" style="--tier: var(--tier-ancient)"><span class="spine-badge">06</span><span class="spine-label">일일 콘텐츠</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section7.html" style="--tier: var(--tier-esther)"><span class="spine-badge">07</span><span class="spine-label">주간 콘텐츠</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section8.html" style="--tier: var(--tier-common)"><span class="spine-badge">08</span><span class="spine-label">캘린더 콘텐츠</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section9.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">09</span><span class="spine-label">골드 수급처</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section10.html" style="--tier: var(--tier-rare)"><span class="spine-badge">10</span><span class="spine-label">스펙업</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section11.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">11</span><span class="spine-label">내실</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section12.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">12</span><span class="spine-label">외부 사이트</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section6.html" style="--tier: var(--tier-ancient)"><span class="spine-badge">06</span><span class="spine-label">동료 시스템</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section7.html" style="--tier: var(--tier-esther)"><span class="spine-badge">07</span><span class="spine-label">일일 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section8.html" style="--tier: var(--tier-common)"><span class="spine-badge">08</span><span class="spine-label">주간 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section9.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">09</span><span class="spine-label">캘린더 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section10.html" style="--tier: var(--tier-rare)"><span class="spine-badge">10</span><span class="spine-label">골드 획득 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section11.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">11</span><span class="spine-label">스펙업</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section12.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">12</span><span class="spine-label">내실</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section13.html" style="--tier: var(--tier-relic)"><span class="spine-badge">13</span><span class="spine-label">외부 사이트</span></a></div>
             </div>
             <div class="spine-progress" aria-hidden="true"><span id="progressBar"></span></div>
         </nav>
@@ -77,27 +84,34 @@
                 <span class="theme-ico theme-ico--sun" aria-hidden="true">☀</span>
                 <span class="theme-ico theme-ico--moon" aria-hidden="true">☾</span>
             </button>
-            <div class="chapter-head"><span class="chapter-chip" aria-hidden="true">01</span><h1 class="main-title" id="1-뉴비용-게임-소개">뉴비용 게임 소개</h1></div>
-<div class="card">
-<p>로스트아크를 한번도 해본적 없는 뉴비들을 대상으로 한 직업 소개 및 간단한 게임 소개입니다.</p>
-<p>뉴비분들이 아니라면 넘어가셔도 상관 없습니다.</p>
-</div>
+            <header class="hero" style="--tier: var(--tier-uncommon)"><img class="hero-img" src="images/VOYAGE_COMMON_0.webp" alt="" fetchpriority="high" style="object-position:50% 47.4%;transform:scale(1);transform-origin:50% 47.4%"><div class="chapter-head"><span class="chapter-chip" aria-hidden="true">01</span><h1 class="main-title" id="1-뉴비용-게임-소개-및-팁">뉴비용 게임 소개 및 팁</h1></div></header>
 
+<div class="card">
+<p><img src="images/0420.webp" alt="0420" style="letter-spacing: -0.01em;"></p>
+<p>신규 · 복귀 유저들을 위한 간단한 게임 소개 및 뉴비용 팁을 정리했습니다.</p>
+<p>게임 시작전에 한번 읽어보시는걸 추천드립니다.</p>
+</div>
 <div class="card fold">
 <h2 id="게임-소개">게임 소개</h2>
-<p><img alt="레이드 컨텐츠" src="images/0279.png" width="1920" height="1080"></p>
-<p>로스트아크는 <strong>레이드</strong>가 메인인 RPG 게임입니다.</p>
+<p><img alt="레이드 컨텐츠" src="images/0279.webp"></p>
+<p>로스트아크는 <span class="hl"><b>레이드</b></span>가 메인인 RPG 게임입니다.</p>
 <p>오픈 초기에는 레이드 외에도 항해, 생활, PVP 등 다양한 방식으로 게임을 즐기고 레벨을 올리는게 가능했습니다.</p>
-<p>하지만 지금은 레이드만 남고 나머지 컨텐츠는 서브 컨텐츠로만 남아있습니다. </p>
-</div>
+<p>하지만 지금은 레이드만 남고 나머지 컨텐츠는 서브 컨텐츠로만 남아있습니다.</p></div>
 
+<div class="card fold"><h2 id="파티를-꼭-해야하나요">파티를 꼭 해야하나요?</h2><img src="images/0247.webp" alt="0247" style="letter-spacing: -0.01em;"><p></p>
+<p>기본적으로 레이드는 4인 파티 혹은 8인 공격대 구성으로 진행을 하게 됩니다.&nbsp;</p>
+<p>그렇다 보니 파티 플레이에 부담을 가진 분들이 게임을 시작하기 어려워하는 경우가 있습니다.</p>
+<p><br></p>
+<p><img src="images/0429.webp" alt="0429"></p>
+<p>하지만 2부 업데이트에서 동료 시스템이 추가되고 싱글 레이드 플레이 가능 난이도를 마스터까지 확장하면서 싱글 플레이 유저들도 충분히 게임을 즐길 수 있게 되었습니다.</p>
+<p>싱글 플레이만으로도 충분히 게임을 즐길 수 있고 최상위 레이드 나이트메어를 제외한 모든 콘텐츠를 플레이 할 수 있습니다.</p></div>
 <div class="card fold">
-<h2 id="쌀먹-되나요">쌀먹 되나요?</h2>
+<h2 id="쌀먹-되나요">쌀먹 되나요</h2>
 <details>
-  <summary>🔍 신뢰도 업데이트 내역</summary>
-  <div class="editor__table-wrapper"><table style="width: 100%;"><tbody><tr><td style="width: 100%; background-color: rgb(239, 239, 239);"><p style="margin-left: 20px;"><span style="font-size: 24px; color: rgb(117, 4, 251);"><b>신뢰도 시스템 추가</b></span></p></td></tr><tr><td><p>&nbsp; <strong>신뢰도 시스템이 추가되었습니다.</strong></p>
+  <summary>🔍 신뢰도 업데이트 내역</summary><div class="editor__table-wrapper">
+<div class="table-scroll"><table style="width: 100%;"><tbody><tr><td style="width: 100%; background-color: rgb(239, 239, 239);"><p style="margin-left: 20px;"><span style="font-size: 24px; color: rgb(117, 4, 251);"><b>신뢰도 시스템 추가</b></span></p></td></tr><tr><td><p>&nbsp; <strong>신뢰도 시스템이 추가되었습니다.</strong></p>
 <ul><li>신뢰도 시스템은 캐릭터 성장을 위한 소비 활동으로 '신뢰도'를 획득하고, 보유한 신뢰도가 다른 모험가와의 거래 시의 수수료 및 거래 가능 여부에 영향을 미치는 시스템입니다.<ul><li>다른 원정대와 우편 및 개인 거래를 통한 골드 거래 시 신뢰도가 감소합니다.</li><li>신뢰도가 부족한 경우 다른 원정대와 우편 및 개인 거래를 통한 골드 거래가 제한될 수 있습니다.</li><li>신뢰도는 <span style="color: rgb(117, 4, 251);">계정 단위</span>로 적용됩니다.<br><br></li></ul></li><li>우편 및 개인 거래를 통한 골드 거래 시 신뢰도는 아래와 같이 사용됩니다.<br><span data-teams="true"><span data-teams="true">※ 골드 수령 시점에 차감되는 수수료(5%)는 발송자의 신뢰도 사용 여부와 무관하게 기존과 동일하게 적용됩니다.</span>&nbsp;</span></li></ul>
-<table style="width: 100%;"><tbody><tr><td style="width: 12.4422%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">적용 항목</span></strong></td><td style="width: 17.6124%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">분류</span></strong></td><td style="width: 16.916%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">신뢰도 차감 대상</span></strong></td><td style="width: 52.9734%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">상세</span></strong></td></tr><tr><td rowspan="2" style="width: 12.4405%; text-align: center;">우편</td><td style="width: 17.6124%; text-align: center;">골드 첨부 우편</td><td style="text-align: center;">골드가 첨부된<br>우편을 보내는 캐릭터</td><td><ul><li>골드가 첨부된 우편 발송 시, 발송 금액에 따라 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우, <span style="color: rgb(117, 4, 251);">부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 송금 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 골드가 첨부된 우편을 보낼 수 없습니다.</li></ul></li><li>골드가 첨부된 우편 회수 또는 반송 시, 해당 우편에 첨부된 골드를 수령하면 기존 우편 발송으로 감소된 신뢰도가 다시 상승합니다.</li></ul></td></tr><tr><td style="text-align: center;">대금 청구 우편</td><td style="text-align: center;">대금을 보내는 캐릭터</td><td><ul><li>대금 지불 시 발송 금액에 따른 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우, <span style="color: rgb(117, 4, 251);">부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 대금 지불 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 첨부 아이템 수령 및 대금을 보낼 수 없습니다.</li></ul></li></ul></td></tr><tr><td style="width: 12.4422%; text-align: center;">개인 거래</td><td style="width: 17.6124%; text-align: center;">개인 거래를 통한<br>골드 거래</td><td style="text-align: center;">골드를<br>보낸 캐릭터</td><td><ul><li>골드를 상대에게 전달하는 시점에 거래 금액에 따른 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우,<span style="color: rgb(117, 4, 251);">&nbsp;부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 거래 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 거래를 완료할 수 없습니다.</li></ul></li></ul></td></tr></tbody></table><br><div data-empty="true" style="margin-left: 20px;"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/notice/beaa05c51c524d2e967e9adbe6c7ad78.png" class="fr-fic fr-dib fr-fil" data-code="0" data-message="beaa05c51c524d2e967e9adbe6c7ad78.png" data-path="/uploadfiles/notice/beaa05c51c524d2e967e9adbe6c7ad78.png"></div>
+<table style="width: 100%;"><tbody><tr><td style="width: 12.4422%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">적용 항목</span></strong></td><td style="width: 17.6124%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">분류</span></strong></td><td style="width: 16.916%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">신뢰도 차감 대상</span></strong></td><td style="width: 52.9734%; text-align: center; background-color: rgb(112, 48, 160);"><strong><span style="color: rgb(255, 255, 255);">상세</span></strong></td></tr><tr><td rowspan="2" style="width: 12.4405%; text-align: center;">우편</td><td style="width: 17.6124%; text-align: center;">골드 첨부 우편</td><td style="text-align: center;">골드가 첨부된<br>우편을 보내는 캐릭터</td><td><ul><li>골드가 첨부된 우편 발송 시, 발송 금액에 따라 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우, <span style="color: rgb(117, 4, 251);">부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 송금 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 골드가 첨부된 우편을 보낼 수 없습니다.</li></ul></li><li>골드가 첨부된 우편 회수 또는 반송 시, 해당 우편에 첨부된 골드를 수령하면 기존 우편 발송으로 감소된 신뢰도가 다시 상승합니다.</li></ul></td></tr><tr><td style="text-align: center;">대금 청구 우편</td><td style="text-align: center;">대금을 보내는 캐릭터</td><td><ul><li>대금 지불 시 발송 금액에 따른 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우, <span style="color: rgb(117, 4, 251);">부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 대금 지불 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 첨부 아이템 수령 및 대금을 보낼 수 없습니다.</li></ul></li></ul></td></tr><tr><td style="width: 12.4422%; text-align: center;">개인 거래</td><td style="width: 17.6124%; text-align: center;">개인 거래를 통한<br>골드 거래</td><td style="text-align: center;">골드를<br>보낸 캐릭터</td><td><ul><li>골드를 상대에게 전달하는 시점에 거래 금액에 따른 신뢰도가 감소합니다.<ul><li>신뢰도가 부족한 경우,<span style="color: rgb(117, 4, 251);">&nbsp;부족한 신뢰도 수치의 25%</span>에 해당하는 추가 수수료가 부과됩니다.<br>※ 예시) 신뢰도 1,000 보유 상태에서 5,000 골드 거래 시, 신뢰도 부족분 4,000의 25%인 1,000 골드가 수수료로 부과됩니다.<br>※ 추가 수수료 지불을 위한 골드가 부족하다면 거래를 완료할 수 없습니다.</li></ul></li></ul></td></tr></tbody></table></div><br><div data-empty="true" style="margin-left: 20px;"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/notice/beaa05c51c524d2e967e9adbe6c7ad78.webp" class="fr-fic fr-dib fr-fil" data-code="0" data-message="beaa05c51c524d2e967e9adbe6c7ad78.webp" data-path="/uploadfiles/notice/beaa05c51c524d2e967e9adbe6c7ad78.webp"></div>
 <ul><li>신뢰도는 우편 및 개인 거래 창에서 표시되며, 신뢰도 증가 또는 감소 시 채팅창의 시스템 메시지로 안내됩니다.</li><li>신뢰도는 아래 활동을 통해 일반 골드 또는 캐릭터 귀속 골드 소모 시 증가합니다.<ul><li>장비 재련/상급 재련</li><li>품질 업그레이드</li><li>콘텐츠 보상 더보기</li><li>장신구 연마</li><li>카르마 개방 및 레벨/랭크 성장</li><li>군단장 장비, 카제로스 장비 제작</li><li>증명의 전장 문장 제작</li><li>엘릭서 제작/정제/연성</li><li>초월 해방/정화/복원</li><li>원정대 영지 연구/지식 전수/만찬 제작/농장(귀속) 제작/펫 특기 훈련<br><br></li></ul></li><li>신뢰도는 일반 골드 또는 캐릭터 귀속 골드 소모량에 따라 아래의 비율로 증가하게 됩니다.<ul><li>일반 골드 1개 사용 시 → &nbsp;신뢰도 1 증가</li><li>캐릭터 귀속 골드 1개 사용 시 신뢰도 0.1 증가<br><br></li></ul></li><li>신뢰도 시스템 적용에 따라, 계정 내 캐릭터의 아래 정보를 기준으로 신뢰도를 소급 적용하였습니다.<ul><li>계정 내 캐릭터의 달성 아이템 레벨</li><li>계정 내 캐릭터의 카르마 랭크 및 레벨</li></ul></li></ul>
 <p><br></p>
 <p style="margin-left: 20px;"><strong>신뢰도 시스템 적용에 따른 기존 거래 관련 조정사항</strong></p>
@@ -113,15 +127,77 @@
 <p><br></p>
 <blockquote><p><strong>개발자 코멘트&nbsp;</strong></p>
 <p>신뢰도 시스템의 기본 방향은 성장 및 소비 없이 골드를 유통하는 일부 유저층에 수수료를 부과하고<br>꾸준한 성장 플레이를 해 오신 대부분의 모험가분들께는 영향을 주지 않는 방향으로 설계되었습니다.<br><br>다만, 신뢰도 시스템 도입과 함께 아이템 거래를 통한 우회 가능성도 사전에 검토되고 있었지만<br>모든 가능성을 시스템으로 차단할 경우 일상적인 플레이에도 영향을 줄 수 있는 경계가 발생하는 것이 불가피한 상황입니다.<br><br>신뢰도 시스템의 목적은 골드 생산 중심 유저만을 타겟으로 삼아 견제하기 위함이지<br>모험가분들의 일상적인 게임 플레이에는 불편을 드리지 않겠다는 목표가 있기 때문에<br>거래소/경매장 상한가 적용 등의 방식으로 일상적인 거래를 침해하지 않는 선에서 제한을 적용하고<br>골드 이동만을 목적으로 한 의도적 아이템 거래나 구매 아이템 양도 행위 등에 대해서는<br>신뢰도 시스템을 의도적으로 우회하는 '어뷰징' 행위로 간주하여<br>시스템 대응과는 별개로 운영정책의 별도 기준에 따라 지속적으로 감지, 적발하여 단호하게 대응할 예정입니다.<br><br>신뢰도 시스템이 도입된 이후에도 모험가 여러분의 불편 사항을 꼼꼼히 살피며<br>보다 안정적인 방향으로 시스템을 보완해 나가도록 하겠습니다.</p></blockquote>
-<p><br></p></td></tr></tbody></table></div>
+<p><br></p></td></tr></tbody>
+    
+    </table></div>
 </details>
-
-<p>안됩니다. </p>
+<details><summary>추가 신뢰도 업데이트</summary>
+  <ul><li><span style="color: rgb(117, 4, 251);">우편 및 개인거래로 아이템 거래 시&nbsp;</span><span data-text-custom-color="#cd519d"><span style="color: rgb(117, 4, 251);">신뢰도가 사용</span>되도록 변경</span>됩니다.<ul><li>아이템에 설정된 신뢰도는 거래소 시세에 따라 변동될 수 있습니다.<br><br></li></ul></li><li>신뢰도가 부족한 상태에서 골드나 아이템을 전달할 경우, <span style="color: rgb(117, 4, 251);">부족한 신뢰도만큼 신뢰도가 음수로 누적</span>됩니다.<ul><li><span style="color: rgb(117, 4, 251);">신뢰도가 일정 기준 이하로 감소하면 기존 골드 수수료 외에 페온이 추가 수수료로 부과됩니다.</span></li><li>페온이 추가 수수료로 부과되는 상태에서는 신뢰도를 0 이상으로 회복해야 추가 수수료가 부과되지 않습니다.<br>※ 신규 계정은 신뢰도가 부족한 경우 처음부터 페온 추가 수수료가 부과되며, 일정 수준 이상의 신뢰도를 획득하거나 STOVE 모바일 인증(OTP)을 등록하면 추가 수수료가 해제됩니다.</li></ul></li></ul>
+  </details>
+<p><span style="letter-spacing: -0.01em;">안됩니다.</span></p>
 <p>신뢰도 생긴 이후로 전업 쌀먹은 불가능합니다. 메랜하러 가십쇼.</p>
 <p>아직도 로아로 전업 쌀먹하는 애들은 머리가 나쁜겁니다.</p>
 <p>2부 업데이트 이후 추가 신뢰도 패치가 들어와서 더 힘들어졌으니 메랜하러 가십쇼.</p>
 </div>
+<div class="card fold"><h2 id="돈이-많이-드나요">돈이 많이 드나요</h2>
+<h3 id="게임-시스템">게임 시스템</h3>
+<div class="table-scroll"><table style="table-layout: fixed;"><thead><tr style="height: 45px;"><th style="width: 50%; text-align: center;">거래(재판매)&nbsp;<span class="tc tc-red">불가능</span></th><th style="width: 50%; text-align: center;">거래(재판매)&nbsp;<span class="tc tc-blue">가능</span></th></tr></thead><tbody><tr style="height: 45px;"><td style="text-align: center;">장비 / 장신구 / 각인 / 카드 / 젬</td><td style="text-align: center;">보석 / 축성</td></tr></tbody></table></div>
+<p>전체적으로 다른 RPG 게임에 비해서 시스템 상 과금이 많이 필요한 게임은 아닙니다.&nbsp;</p>
+<p>대부분의 스펙업 요소가 거래(재판매)가 불가능하고 과금을 통해 강화된 아이템을 구매하는게 아니라 아이템 강화에 필요한 재료를 구매하는 방식입니다.</p>
+<p>거래 가능 아이템을 구매하는 다른 RPG 게임과는 다르게 과금으로 장비를 살 수 없어서 한번에 큰 과금은 필요없습니다.</p>
+<p>반대로 말하자면 스펙업을 해도 대부분 귀속이기 때문에 접을 때 아이템을 팔 수 없어서 회수가 불가능합니다.</p>
+<p><br></p>
+<p>장비가 귀속인 대신 강화 비용 자체가 저렴합니다.</p>
+<p>시즌초부터 최상위권을 유지하는게 아니라면 큰 과금 없이도 모든 컨텐츠를 즐길 수 있습니다.</p>
+<p><span style="letter-spacing: -0.01em;">게임 자체 구조가 최상위 선발대 유저가 아니더라도 최상위 레이드를 플레이 할 수 있게 설계되어 있어서 시간만 들인다면 무과금 유저도 엔드 컨텐츠를 즐길 수 있습니다.</span></p>
+<p><br></p>
+<h3 id="신규-복귀-유저">신규 복귀 유저</h3>
+<p><img src="images/%EC%9E%84%EC%8B%9C%20%EC%9D%B4%EB%AF%B8%EC%A7%80.webp" alt="임시 이미지"></p>
+<p>신규 유저의 경우 모베캠 이벤트로 제공하는 보상이 굉장히 크기 때문에 이벤트로 천천히 키우시다가 패키지 정도만 구매하셔도 게임하는데 아무 문제 없습니다.</p>
+<p>2부 업데이트로 싱글 플레이도 강화되었기 때문에 본인 템포에 맞춰서 천천히 즐기시다가 필요할 때 패키지 정도만 과금하시면 됩니다.</p>
+<p><br></p>
+<h3 id="선발대">선발대</h3>
+<p><img src="images/412.webp" alt="412"></p>
+<p>하지만 최상위권 선발대 유저들은 어느 정도 과금이 필요합니다.</p>
+<p>게임 특성상 신규 스펙업 요소의 비용이 시간이 지날수록 빠르게 감소합니다.&nbsp;<span style="letter-spacing: -0.01em;">한달만 늦게 스펙업을 해도 비용이 굉장히 많이 내려갑니다.&nbsp;</span></p>
+<p>하지만 최상위권 선발대들은 그런거 신경쓰지 않고 스펙업 요소가 나오자마자 바로 스펙업을 해야하기 때문에 가장 비쌀 때 스펙업을 할 수 밖에 없습니다.</p>
+<p>그러다보니 일반 유저들에 비해서 훨씬 많은 비용이 들고 과금 없이는 최상위권 스펙을 유지하기 어렵습니다.</p>
+<p><span style="letter-spacing: -0.01em;"><br></span></p>
+<p><span style="letter-spacing: -0.01em;">한가지 알아두어야 할점은 최상위권 선발대라고 한다면 더퍼스트 같은 스피드런 이벤트가 존재하는 특정 레이드에서 탑10급을 노리는 유저를 의미합니다.</span></p>
+<p><span style="letter-spacing: -0.01em;">위에서도 말했지만 선발대가 아니더라도 최상위 레이드를 플레이 할 수 있기 때문에 본인이 선발대라고 착각하는 사람들이 커뮤니티에 많은데 대부분 선발대가 아닙니다.</span></p>
+<p><span style="letter-spacing: -0.01em;"><br></span></p>
+<h3 id="에스더-무기"><span style="letter-spacing: -0.01em;">에스더 무기</span></h3>
+<p><img src="images/0413.webp" alt="0413"></p>
+<p>에스더 무기의 경우 돈이 정말 많이 듭니다.</p>
+<p>2026년 12월 16일 기준 5억1800만 골드가 들어갑니다. 당시 골드가격 기준으로 약 2,300만원 정도인데 에스더는 에스더 무기만 간다고 끝이 아닙니다.</p>
+<p>품위 유지를 위해 다른 스펙업들도 엔드급으로 맞춰야 하기 때문에 저기에 추가로 돈이 필요합니다.&nbsp;</p>
+<p>대충 보석만 해도 1억 5000만 골드는 필요하고 나머지 스펙업까지 한다면 2억 골드 이상은 필요합니다.&nbsp;</p>
+<p>근데 위에서도 얘기했지만 로아는 회수가 안됩니다. 접을 때 보석 말고는 팔 수 있는게 없으니까 에스더는 돈이 있더라도 신중하게 생각해서 갑시다.</p>
+<p>물론 다른 RPG랑 비교해서 싸다고 말씀하시면 할 말은 없습니다.</p></div>
+<div class="card fold"><h2 id="사람들이-질문에-대답을-안해줘요">사람들이 질문에 대답을 안해줘요</h2>
+<p>2부 업데이트 이후 바뀐 내용이나 새로 추가된 내용이 너무 많아서 기존 유저들도 모르는 내용이 많습니다.</p>
+<p>뉴비 배척하는게 아니라 진짜로 몰라서 안해주는겁니다.</p></div>
+<div class="card fold"><h2 id="서버-선택">서버 선택</h2>
+<p><img src="images/0385.webp" alt="0385"></p>
+<p>로스트아크는 기본적으로 전서버 매칭이 지원됩니다.</p>
+<p>레이드 컨텐츠나 경매장 등 대부분의 컨텐츠에서 전서버 통합이기 때문에 어떤 서버를 가셔도 상관이 없습니다.</p>
+<p>다만 길드 콘텐츠 출시를 예고한 상태이기 때문에 길드를 보고 서버를 선택하셔도 좋습니다.</p>
+<p>현재 사람이 가장 많은 서버는 루페온이고 가장 적은 서버는 니나브입니다.</p></div>
+<div class="card fold"><h2 id="길드-가입">길드 가입</h2>
+<p><img src="images/0430.webp" alt="0430"></p>
+<p>1부에서는 길드 활동을 통해 혈석을 획득하고 다양한 보상으로 교환하는 방식이었습니다.</p>
 
+
+<p>2부에서는 혈석이 삭제되었고 길드 활동을 통해 포인트를 쌓고 포인트에 따라 주마다 보상을 선택하는 방식으로 바뀌었습니다.</p>
+<p><span style="letter-spacing: -0.01em;">기존의 1인 혈석 길드처럼 1인 길드를 통해서도 보상을 받는게 가능하니 1인 길드라도 만들어서 보상을 받는걸 추천드립니다.</span></p>
+<p>다만 길드 콘텐츠 업데이트가 예고되었으니 길드 콘텐츠에 관심이 있으시다면 길드를 가입하시면 되겠습니다.</p>
+<p><br></p>
+<p><img src="images/0386.webp" alt="0386"></p>
+
+
+
+
+<p>가입 시 원정대 가입을 통해 하나의 길드에 여러 캐릭터를 한번에 가입이 가능합니다. 물론 다른 길드에 나눠서 가입도 가능합니다.</p></div>
 <div class="card fold">
 <h2 id="직업-소개">직업 소개</h2>
 <p>로스트아크는 <strong>딜러</strong>와 <strong>서포터</strong>로 직업군이 나누어지며, 기본 1파티는 <strong>딜러 3명 + 서포터 1명</strong>으로 구성됩니다.</p>
@@ -131,6 +207,7 @@
 <p>신규 유저들은 아무래도 딜러를 키우는 사람이 많으니까요.</p>
 <p>하지만 항상 모든 구간에서 랏폿인건 아니고 신규 레이드 난이도나 업데이트에 따라 랏딜인 경우도 있으니</p>
 <p>신규 유저분들은 그냥 하고 싶은거 하시면 됩니다.</p>
+<p>2부 업데이트로 동료 시스템이 추가되고 싱글 난이도가 개편되면서 랏폿 걱정없이 플레이가 가능하니 원하시는 직업 하시면 됩니다.</p>
 
 <h3 id="딜러-직업군">딜러 직업군</h3>
 <div class="dealer-random-banner" id="dealerbanner"></div>
@@ -140,7 +217,7 @@
 <p>사멸은 공격 타입이 <strong>'백어택'</strong> 또는 <strong>'헤드어택'</strong>이 주류인 직업을 말합니다.</p>
 <div class="attack-compare-grid" style="width: 100%; max-width: 100%;">
   <div class="attack-card back">
-    <img alt="백어택" src="images/0255.png" width="700" height="460"><div class="attack-header">🎯 백어택 (Back Attack)</div>
+    <img alt="백어택" src="images/0255.webp"><div class="attack-header">🎯 백어택 (Back Attack)</div>
     
     <ul>
       <li><b>위치</b>: 몬스터 후방 공격</li>
@@ -148,7 +225,7 @@
     </ul>
   </div>
   <div class="attack-card head">
-    <img alt="헤드어택" src="images/0256.png" width="700" height="460"><div class="attack-header">🛡️ 헤드어택 (Head Attack)</div>
+    <img alt="헤드어택" src="images/0256.webp"><div class="attack-header">🛡️ 헤드어택 (Head Attack)</div>
     
     <ul>
       <li><b>위치</b>: 몬스터 전방 공격</li>
@@ -162,7 +239,7 @@
 <p>어그로가 수시로 바뀌기 때문에 몬스터 헤드/백 방향이 계속해서 바뀌고 이걸 따라가면서 딜을 해야 하기 때문에 사멸 직업군이 타대 직업군 보다 난이도가 높습니다.</p>
 <p>그렇다고 리턴이 더 좋으냐 하면 딱히 그렇지도 않습니다.</p>
 <p>로스트아크 직업 밸런스는 이유가 있어서 세거나 약한게 아닙니다.</p>
-<p>그냥 이병탁 마음에 드는 캐릭터가 쌔기 때문에 사멸 직업군이라고 비사멸 직업군보다 강한것도 아니고 비사멸 직업군이라고 사멸 직업군보다 약한것도 아닙니다.</p>
+<p>그냥 이병탁 마음에 드는 캐릭터가 쌔기 때문에 난이도가 어렵다고 강한 직업이 아닙니다.</p>
 <p>난이도도 비사멸 직업에 비해 어렵고 그렇다고 리턴이 큰것도 아니기 때문에 뉴비들에게 추천을 한다면 비사멸 직업군을 추천합니다.</p>
 <p>하지만 키우면 안될 정도로 리스크가 큰건 아니라서 사멸 직업을 하고 싶다면 하셔도 상관없습니다.</p>
 <h4>비사멸 직업군 (타대)</h4>
@@ -176,110 +253,223 @@
 <p>서포터는 <strong>바드, 홀리나이트, 도화가, 발키리</strong> 4개의 직업이 있습니다.</p>
 
 <p>기존에는 서포터의 영향력이 너무 커서 서포터가 못하면 공대 전체가 힘들어지는 일이 많았지만 서포터 저점 패치로 부담이 줄어들었습니다.</p>
-<p>또 기존에는 싱글 레이드를 딜러 세팅으로 바꿔서 진행해야 하는 문제가 있었지만 동료 시스템 추가로 서포터 세팅으로 싱글 레이드 진행이 가능해졌습니다.</p>
+<p>또 기존에는 싱글 레이드를 딜러 세팅으로 바꿔서 진행해야만 해서 서포터 감수성이 부족하다는 문제가 있었습니다.</p>
+<p><span style="letter-spacing: -0.01em;">하지만 동료 시스템 추가로 서포터 세팅으로 싱글 레이드 진행이 가능해져서 감수성 문제가 해결됐습니다.</span></p>
 <p>이전보다 서포터에 대한 부담도 많이 줄었고 플레이 감성도 괜찮아져서 서포터를 좋아하는 뉴비들은 키우셔도 됩니다.</p>
 
 </div>
-
 <div class="card fold">
 <h2 id="전투-시스템-소개">전투 시스템 소개</h2>
-<p><img src="images/0360.png" alt="0360" width="1920" height="1080"></p>
+<p><img src="images/0360.webp" alt="0360"></p>
 <p>간단한 전투 시스템 소개입니다.</p>
 <p><mark>전부 게임 튜토리얼에 있는 내용입니다.</mark></p>
 <p>로스트아크를 처음 플레이하는 유저라면 튜토리얼은 반드시 진행해줍시다. 제발요</p>
 <h3 id="무력화">무력화</h3>
 <p><br></p>
-<p><img alt="무력화" src="images/0260.png" width="701" height="449"></p>
+<p><img alt="무력화" src="images/0260.webp"></p>
 <p>네임드 등급 이상 몬스터는 체력바 밑에 무력화 게이지가 있습니다.</p>
 <p>무력화 게이지는 데미지가 아니라 스킬에 있는 '무력화' 피해에 따라 감소하며 무력화 게이지가 모두 감소하면 무력화 상태에 빠집니다.</p>
-<p><img alt="무력화 패턴" src="images/0261.png" width="700" height="460"></p>
+<p><img alt="무력화 패턴" src="images/0261.webp"></p>
 <p>
 특정 레이드에서는 무력화를 해야하는 패턴이 존재합니다. </p>
 <p>몬스터에 무력화 게이지가 따로 표시되며 무력화 게이지를 모두 깎지 못하면 실패하게 됩니다.</p>
 <p>로스트아크 레이드에서 가장 많이 패턴으로 나오는 시스템이기 때문에 반드시 알아두셔야 합니다.</p>
 <p>직업별로 무력화 수치가 다르고 스킬마다 다르기 때문에 자기 캐릭터에 대해서는 어떤 스킬이 무력화가 높은지 반드시 파악하고 계셔야 합니다.</p>
 <h3 id="부위-파괴">부위 파괴</h3>
-<p><img alt="부위 파괴" src="images/0262.png" width="897" height="453"></p>
+<p><img alt="부위 파괴" src="images/0262.webp"></p>
 <p>
 일부 몬스터는 부위 파괴가 가능합니다.</p>
-<p><img alt="부위 파괴" src="images/0263.png" width="557" height="348"></p>
+<p><img alt="부위 파괴" src="images/0263.webp"></p>
 <p>
 파괴 효과가 있는 스킬이나 배틀 아이템으로 파괴 수치를 누적시킬 수 있으며 일정 수치 이상 파괴되면 부위 파괴 상태가 됩니다.</p>
 <p>부위 파괴 이후에는 몬스터의 패턴이 변경되거나 약화됩니다.</p>
 <p>무력화와 마찬가지로 레이드 패턴으로 많이 나오니 본인 캐릭터에 대해서는 어떤 스킬에 파괴가 달렸는지 알고 있어야 합니다.</p>
 <h3 id="카운터">카운터</h3>
-<p><img alt="카운터" src="images/0257.png" width="897" height="453"></p>
+<p><img alt="카운터" src="images/0257.webp"></p>
 <p>
 몬스터가 특정 패턴에서 파랗게 빛나면 '카운터' 스킬로 패턴을 저지할 수 있습니다.</p>
-<p><img alt="카운터 스킬" src="images/0258.png" width="689" height="399"></p>
+<p><img alt="카운터 스킬" src="images/0258.webp"></p>
 <p>
 직업별로 카운터 스킬이 존재하며 카운터 스킬로 헤드어택을 성공했을 때만 카운터에 성공합니다.</p>
 <p>레이드 기믹에 많이 활용되는 패턴이기 때문에 연습해두시면 좋습니다.</p>
 <h3 id="저스트-가드">저스트 가드</h3>
-<p><img alt="저스트 가드" src="images/0259.png" width="897" height="453"></p>
+<p><img alt="저스트 가드" src="images/0259.webp"></p>
 <p>
 몬스터가 특정 패턴에서 노랗게 빛나면 적절한 타이밍에 맞춰 'G'키를 눌러 저스트 가드를 할 수 있습니다.</p>
 <p>저스트 가드 성공 시 피해를 받지 않고 방어할 수 있습니다.</p>
 <p>카운터와 마찬가지로 레이드 기믹에 많이 활용되기 때문에 연습하시면 좋습니다.</p>
 </div>
+<div class="card fold"><h2 id="통합-프리셋">통합 프리셋</h2>
+<p><img src="images/0390.webp" alt="0390"></p>
+<p>통합 프리셋은 각종 프리셋을 원하는 상태로 저장해서 콘텐츠별로 사용할 수 있도록 제공하는 편의 기능입니다.</p>
+<p>여러 세팅을 통합 프리셋에 개별로 저장한 후 콘텐츠 설정에 미리 저장된 프리셋을 등록하면 콘텐츠 입장 시 자동으로 프리셋이 변경됩니다.</p>
+<p>로아는 직업에 따라 다르지만 일반적으로 콘텐츠별로 사용하는 세팅이 달라지는데 해당 콘텐츠와 맞지 않는 세팅으로 콘텐츠 진행 시 불편한게 많습니다.</p>
+<p>그러니 미리미리 통합 프리셋을 잘 설정해서 콘텐츠에 맞는 세팅으로 진행하시는게 좋습니다.</p></div>
+<div class="card fold"><h2 id="추천-스킬-스킬-코드">추천 스킬 / 스킬 코드</h2>
+<h3 id="추천-스킬">추천 스킬</h3>
+<p><img src="images/0387.webp" alt="0387"></p>
+<p>인게임 스킬창에서 추천 스킬을 선택할 수 있습니다.</p>
+<p>굉장히 성능이 좋습니다. 처음 나왔을 때는 성능이 안좋아서 추천을 안했지만 지속적인 개선으로 상당히 성능이 좋아졌습니다.</p>
+<p>물론 고인물들 기준으로는 최상위 유저들만 사용하는 세팅이 따로 존재할 수도 있겠지만 일반적인 유저들 기준으로는 추천 세팅만으로도 충분히 플레이가 가능합니다.</p>
+<p>본인 직업 가이드 찾아서 세팅하는게 가장 좋겠지만 게임 막 시작해서 정신없는 뉴비들은 추천 스킬 세팅으로 게임 시작하셔도 좋습니다.</p>
+<h3 id="스킬-코드">스킬 코드</h3>
+<p><img src="images/0388.webp" alt="0388"></p>
+<p>스킬 코드는 스킬 및 세팅을 공유하는 방법입니다.</p>
+<p>스킬 코드를 입력하여 스킬 및 장비 세팅을 프리셋에 저장할 수 있습니다.</p>
+<p><img src="images/0389.webp" alt="0389"></p>
+<p>다른 유저가 공유한 스킬 코드를 사용하거나 공식 홈페이지 전투정보실 - 스킬 탭 하단 스킬 코드에서 확인 가능합니다.</p></div>
 
+<div class="card fold"><h2 id="아크라시아-투어">아크라시아 투어</h2>
+<p><img src="images/0106.webp" alt="0106"></p>
+<p><img src="images/0107.webp" alt="0107"></p>
+<p>로스트아크는 내실이라는게 존재합니다.</p>
+<p>내실은 원정대 단위로 공유되는 스펙업 수단의 일종으로 골드로 구매가 불가능하고 직접 플레이해서 획득해야합니다.</p>
+<p>게임이 오래되다 보니 필요한 내실의 양이 많아지고 뉴비들이 직접 내실을 쌓는게 어려워지다보니 뉴비 지원용으로 아크라시아 투어라는 내실 점핑이 만들어졌습니다.</p>
+<p>아크라시아 투어 진행 시 간단한 퀘스트 진행만으로 굉장히 많은 내실을 지원해주니 뉴비들이라면 빠르게 진행하는걸 추천드립니다.&nbsp;</p></div>
+<div class="card fold"><h2 id="맵-이동">맵 이동</h2>
+<h3 id="정기선">정기선</h3>
+<p><img src="images/0398.webp" alt="0398"></p>
+<p>월드맵 하단에 위치한 [정기선 승선] 버튼을 통해 정기선을 탈 수 있습니다.</p>
+<p><img src="images/0399.webp" alt="0399"></p>
+<p>정기선은 모든 맵을 이동하지는 못하고 대륙과 이벤트섬만 이동이 가능합니다.&nbsp;</p>
+<h3 id="비프로스트">비프로스트</h3>
+<p><img src="images/0393.webp" alt="0393"></p>
+<p>비프로스트는 장소에 제한 없이 위치를 저장해두고 즉시 이동할 수 있는 기능입니다.</p>
+<p><img src="images/0395.webp" alt="0395"></p>
+<p>기본적으로 1칸이 제공되고 비프로스트의 열쇠를 사용해 2칸을 더 늘릴 수 있습니다. 베아트리스 축복 사용 시 2칸, 피시방 사용 시 1칸이 더 추가 됩니다.</p>
+<p>비프로스트의 열쇠는 원정대 레벨 60 달성 보상 / 이그네아의 징표 9개 보상으로 받을 수 있습니다.</p>
+<p><img src="images/0400.webp" alt="0400"></p>
+<p>원정대 레벨은 쉽게 달성이 가능하지만 이그네아의 징표 9개는 쉽지 않습니다.&nbsp;</p>
+<p>하지만 어차피 8개 보상에 스킬 포인트 물약이 있어서 모으긴 해야 합니다.</p>
+<h3 id="귀환의-노래">귀환의 노래</h3>
+<p><img src="images/0394.webp" alt="0394"></p>
+<p>귀환의 노래는 지정한 대도시의 귀환의 석상으로 이동하는 방식입니다.</p>
+<p><img src="images/0396.webp" alt="0396"></p>
+<p>대도시에 있는 귀환의 석상을 클릭해 등록이 가능합니다.&nbsp;</p>
+<p>직접 귀환의 석상으로 이동할 필요 없습니다. 월드맵에서 원하는 맵을 찾아서 클릭하시면 됩니다.</p>
+<p><img src="images/0397.webp" alt="0397"></p>
+<p>보안 등록과 베아트리스의 축복을 사용하면 쿨타임을 크게 줄일 수 있습니다.</p>
+<h3 id="천공의-노래">천공의 노래</h3>
+<p><img src="images/411.webp" alt="411"></p>
+
+<p>게임 초반에는 대륙만이 아니라 다양한 섬을 이동하는 일이 많습니다.&nbsp;</p>
+<p>대륙간 이동은 정기선을 통해 가능하지만 섬 이동은 비프로스트가 쿨타임이라면 배를 타고 이동해야 하는데 뉴비들 배는 성능이 좋지 않아 시간이 오래걸립니다.</p>
+<p>이때 천공의 노래를 사용해 엘가시아로 이동이 가능한데 이건 섬에서도 가능합니다.&nbsp;</p>
+<p>엘가시아에는 니아 마을로 이동하는 포탈이 있어서 천공의 노래 → 엘가시아 → 니아마을 → 정기선 순서로 섬에서 대륙으로 이동이 가능합니다.</p>
+<p>뉴비때는 배를 타고 이동하는 것보다 빠르니 비프로스트와 귀환의 노래 쿨타임때는 천공의 노래를 사용하시면 되겠습니다.</p></div>
 <div class="card fold">
 <h2 id="배럭">배럭</h2>
-<p><img alt="이미지 47" src="images/0047.png" width="760" height="493"></p>
+<h3 id="배럭이란">배럭이란?</h3>
+<p><img alt="이미지 47" src="images/0047.webp"></p>
 <p>레이드가 메인 컨텐츠이지만 주간 입장 횟수가 제한되어 있고 플레이 타임이 그렇게 길지 않기 때문에 캐릭터 하나만 키울 경우 게임이 할 게 없습니다.</p>
-<p>그래서 자연스럽게 부캐릭터를 키우게 되는데 부캐릭터에 투자를 많이 하지 않고 단순히 골드 벌이용으로 키우는걸 배럭이라고 합니다.</p>
+<p>로스트아크는 주간 콘텐츠의 보상 횟수가 제한되어 있기 때문에 여러 캐릭터를 육성하면 추가로 재화와 골드를 확보할 수 있습니다.&nbsp;</p>
+<p>이처럼 본캐릭터보다 적은 투자를 통해 골드 수급을 목적으로 육성하는 부캐릭터를 배럭이라고 합니다.</p>
 <p>배럭은 단순히 골드 벌이용 캐릭터이기 때문에 스펙업에 큰 투자를 하지 않고 벌리는 골드를 본캐릭터에 몰아주거나 다른 용도로 사용을 하게 됩니다.</p>
 <p>배럭이 필수는 아니지만 배럭 없이 캐릭터를 키우려면 아무래도 돈이 많이 필요하기 때문에 과금을 많이 하는 유저가 아니라면 자연스럽게 배럭을 키우게 될 겁니다.</p>
 <p>귀속 골드와 지옥 컨텐츠가 생긴 이후부터는 큰 투자 없이 귀속 골드와 귀속 재화만으로도 배럭을 키우는게 가능해졌습니다.</p>
+<h3 id="지식-전수">지식 전수</h3>
+<p><img src="images/0392.webp" alt="0392"></p>
+<p>지식 전수를 통해 4티어 배럭을 쉽게 만들 수 있습니다.</p>
+<p>원정대에 쿠르잔 북부 메인 퀘스트를 클리어한 캐릭터가 있다면 쿠르잔 북부까지 지식 전수가 가능합니다.</p>
+<p>순서대로 대륙별 지식 전수를 수행하면 되는데 <b>로웬</b>은 진행하지 않아도 상관 없습니다. 쿠르잔 북부까지 총 52600골드가 소모됩니다.</p>
+<p>쿠르잔 북부까지 지식 전수 완료 시 1640 배럭을 하나 만들 수 있습니다.</p>
+<h3 id="증명-실링-수급">증명 실링 수급</h3>
+<p><img src="images/0391.webp" alt="0391"></p>
+<p>1640 배럭을 만드는 가장 큰 이유는 증명을 통해 실링을 수급하기 위해서 입니다.</p>
+<p>처음 게임을 시작하면 다른 재화들도 물론 부족하지만 실링이 굉장히 부족합니다.</p>
+<p>실링은 골드로 구매가 가능하긴 하지만 효율이 매우 안좋기 때문에 절대로 골드로 실링을 구매하면 안되고 인게임 플레이를 통해 획득해야 합니다.</p>
+<p>실링을 모으기 가장 쉽고 좋은 방법이 낙원 증명 콘텐츠입니다.&nbsp;</p>
+<p>주차별로 증명 단계가 열리며 단계별로 실링을 받을 수 있는데 15단계까지 열리기 때문에 굉장히 많은 실링을 받을 수 있습니다.</p>
 </div>
-
-
-
 <div class="card fold"><h2 id="6회-제한">6회 제한</h2>
-<p><img alt="이미지 47" src="images/0047.png" width="760" height="493"></p>
-<p><a href="https://lostark.game.onstove.com/GameGuide/Pages/%EC%BD%98%ED%85%90%EC%B8%A0%20%ED%98%84%ED%99%A9%20%ED%99%95%EC%9D%B8#h3-2">➡️ 엔드 콘텐츠 골드 보상 획득</a></p>
+<p><img alt="이미지 47" src="images/0047.webp"></p>
+<p><a href="https://lostark.game.onstove.com/GameGuide/Pages/%EC%BD%98%ED%85%90%EC%B8%A0%20%ED%98%84%ED%99%A9%20%ED%99%95%EC%9D%B8#h3-2" target="_blank" rel="noopener noreferrer">➡️ 엔드 콘텐츠 골드 보상 획득</a></p>
 <p>로스트아크는 원정대별로 6개의 캐릭터만 골드를 획득할 수 있습니다.</p>
-<p>보통 6회 제한이라고 하는데 7번째 캐릭터부터는 귀속 골드만 획득 할 수 있습니다.</p>
+<p>보통 6회 제한이라고 하는데 7번째 캐릭터부터는 <b>귀속 골드</b>만 획득 할 수 있습니다.</p>
 <p>예전에는 7번째 캐릭터부터는 아예 골드를 획득할 수 없었지만 2부 업데이트 후 귀속 골드로 지급받을 수 있게 되었습니다.</p></div>
 <div class="card fold">
 <h2 id="귀속-골드">귀속 골드</h2>
-<p><img alt="이미지 283" src="images/0283.png" width="842" height="556"></p>
+<p><img alt="이미지 283" src="images/0283.webp"></p>
 <p>특정 컨텐츠나 레이드에서는 '<b>귀속 골드</b>'를 얻을 수 있습니다.</p>
 <p>귀속 골드는 획득한 캐릭터에 귀속되는 재화로 경매장이나 유저간 거래를 제외한 대부분의 컨텐츠에서 사용이 가능합니다.</p>
 <p>신뢰도와 함께 로아 쌀먹이 어려운 이유로 꼽힙니다. </p>
-<p>하지만 쌀먹이 아니라면 귀속 골드 도입 이후 귀속 재화 획득량이 크게 늘어났기 때문에 오히려 배럭 키우기가 더 쉬워졌습니다.</p>
+<p>하지만 쌀먹이 아니라면 귀속 골드 도입 이후 귀속 재화 획득량이 늘어났기 때문에 오히려 배럭 키우기가 더 쉬워졌습니다.</p>
 </div>
-
 <div class="card fold">
-<h2 id="레이드-관련-용어">레이드 관련 용어</h2>
-<h3 id="헤딩팟">헤딩팟</h3>
+<h2 id="뉴비용-레이드-가이드">뉴비용 레이드 가이드</h2>
+<p>레이드 관련해서 뉴비들이 알아두시면 좋은 내용들입니다.</p>
+<h3 id="레이드-난이도">레이드 난이도</h3>
+<p><img src="images/0429.webp" alt="0429"></p>
+
+<p>2부에서 난이도가 개편되었습니다.</p>
+<p>주요 변경점은 3가지입니다.</p>
+<p></p>
+<ol><li>마스터 난이도 추가<br>기존의 하드와 나이트메어의 난이도 차이가 너무 커서 그 중간 난이도인 마스터 난이도가 추가되었습니다.</li><li>싱글 난이도를 노말 난이도로 합병<br>기존에는 싱글과 노말 난이도가 공존했고 보상 골드의 귀속 여부만 달랐습니다. 이제는 싱글 난이도와 노말 난이도가 같아졌습니다.</li><li>싱글 난이도 확대<br>최대 마스터 난이도까지 싱글 플레이가 가능해졌습니다. <br>기존의 싱글 레이드는 난이도가 너무 낮아서 플레이하는 만족도가 떨어졌었는데 난이도가 늘어나서 싱글 플레이의 만족도가 올라갈 것으로 기대됩니다.</li></ol>
+<p></p>
+<p><br></p>
+<h3 id="레이드-파티-구분">레이드 파티 구분</h3>
+<p><br></p>
+<ol class="ig-scale"><li><b>헤딩팟</b></li><li><b>트라이팟</b></li><li><b>클경팟</b></li><li><b>다클경/반숙팟</b></li><li><b>숙련팟</b></li><li><b>숙제팟</b></li></ol>
+<h4>헤딩팟</h4>
 <p>아무런 공략도 안보고 레이드 트라이를 하는 파티를 의미합니다. </p>
-<p>레이드 출시 직후에 아무런 공략이 나오지 않은 상태에서 트라이를 하는 파티를 의미하는대 오픈런을 하는 공대가 아니라면 보통 하지 않습니다.</p>
-<h3 id="트라이팟">트라이팟</h3>
+<p>레이드 출시 직후에 아무런 공략이 나오지 않은 상태에서 트라이를 하는 파티를 의미하는데 오픈런을 하는 공대가 아니라면 보통 하지 않습니다.</p>
+<h4>트라이팟</h4>
 <p>공략을 숙지한 상태에서 레이드 트라이를 하는 파티를 의미합니다.</p>
+<p>레이드를 처음 가는 유저는 대부분 공략을 보고 트라이팟을 가게 됩니다.</p>
 <blockquote class="warn"><p>⚠️ 공략을 반드시 숙지한 상태로 트라이하셔야 합니다.&nbsp;</p></blockquote>
-<h3 id="클경팟">클경팟</h3>
+<h4>클경팟</h4>
 <p>클리어를 해본 경험자들로 진행하는 파티입니다.</p>
 <p>클리어를 해봤다는건 공략을 알고 있다는 의미이니 큰 기믹은 당연히 할 줄 알아야 하고 짤패턴에 익숙하지 않아서 숙련이라고 할 수 없는 파티입니다.</p>
-<blockquote class="warn"><p>⚠️ 절대로 공략을 모르는 상태에서 가시면 안됩니다. 눕클이든 선클이든 클리어 경험이 있다는건 공략은 알고 있다는 의미여야 합니다.</p></blockquote>
-<h3 id="반숙팟">반숙팟</h3>
+<blockquote class="warn"><p>⚠️ 절대로 공략을 모르는 상태에서 가시면 안됩니다. 클리어 경험이 눕클이든 선클이든 클리어 경험이 있다는건 공략은 알고 있다는 의미여야 합니다.</p></blockquote>
+<h4>다클경/반숙팟</h4>
 <p>클경팟과 숙련팟 사이의 파티입니다.</p>
-<p>클경은 여러번인대 그렇다고 숙련도 아닌 말 그대로 반만 숙련인 파티입니다. 주로 짤패를 어려워하는 사람들이 많이 갑니다. </p>
+<p>클경은 여러번인데 그렇다고 숙련도 아닌 말 그대로 반만 숙련인 파티입니다. 주로 짤패를 어려워하는 사람들이 많이 갑니다. </p>
 <p>당연히 기믹은 할 줄 알아야 합니다.</p>
-<h3 id="숙련팟">숙련팟</h3>
+<h4>숙련팟</h4>
 <p>말그대로 숙련자들로 진행하는 파티입니다.</p>
 <p>기믹도 다 알고 짤패턴도 다 알아서 진행하는데 절대 문제가 생겨서는 안되는 파티입니다.</p>
-<h3 id="숙제팟">숙제팟</h3>
+<h4>숙제팟</h4>
 <p>말그대로 레이드를 숙제처럼 뺄 수 있는 빡숙들로 이루어지는 파티입니다.</p>
 <p>빡숙이라면 죽어서는 안되겠지만 뭔가 이슈가 있어서 누군가 죽더라도 나머지 인원이 문제없이 클리어할 수 있을 정도의 숙련도가 필요합니다.</p>
-<h3 id="버스">버스</h3>
+<h4>버스</h4>
 <p>골드를 받고 레이드 클리어를 해주는 파티를 의미합니다.</p>
 <p>문제가 많이 되고 있기는 합니다. 해외서버의 경우 버스를 막는 시도가 있기도 했는데 아직 한국서버는 직접적인 조치가 취해지지는 않고 있습니다.</p>
-<p>레이드 관련 이벤트가 있을때는 특히 커뮤니티에서 언급이 많이 되는대 버스도 그렇고 대리도 그렇고 스마게가 확실하게 제재를 하고 있지는 않아서 진짜 심하게 어그로를 끌지 않는 이상 제재당하지는 않을겁니다.</p>
-<h3 id="딜버스">딜버스</h3>
+<p>레이드 관련 이벤트가 있을 때는 특히 커뮤니티에서 언급이 많이 되는데 버스도 그렇고 대리도 그렇고 스마게가 확실하게 제재를 하고 있지는 않아서 진짜 심하게 어그로를 끌지 않는 이상 제재당하지는 않을 겁니다.</p>
+<h4>딜버스</h4>
 <p>해당 레이드 기준으로 오버스펙인 딜러가 딜을 밀어주는 파티를 의미합니다.</p>
 <p>일반 버스와는 다르게 같이 레이드를 진행을 하셔야 합니다.</p>
 <p>보통 클리어 후 나오는 경매 보상을 버스 기사가 가져가거나(경미참) 버스 기사에게 명예를 주거나 합니다.</p>
+<p><br></p>
+<h3 id="도핑">도핑</h3>
+<h4>만찬</h4>
+<p><img src="images/0405.webp" alt="0405"></p>
+<p>원정대 영지에서 만찬을 제작해 먹을 수 있습니다.</p>
+<p>3종류의 옵션 중 원하는 옵션을 선택해서 먹을 수 있고 딜러는 공이속, 서폿은 체력을 주로 먹습니다.</p>
+<p>만찬은 종류별로 효과가 조금씩 다릅니다.&nbsp;</p>
+<div class="table-scroll"><table style="table-layout: fixed;"><thead><tr style="height: 45px;"><th style="width: 25%; text-align: center;">만찬 종류</th><th style="width: 25%; text-align: center;">제작 재료</th><th style="width: 25%; text-align: center;">기본 효과</th><th style="width: 25%; text-align: center;">지속 시간</th></tr></thead><tbody><tr style="height: 45px;"><td style="text-align: center;">일반 만찬</td><td style="text-align: center;">생활 재료</td><td style="text-align: center;"><span class="tc tc-blue">무기 공격력</span></td><td style="text-align: center;">2시간</td></tr><tr style="height: 45px;"><td style="text-align: center;">피시방 만찬</td><td style="text-align: center;">피시방 만찬 쿠폰</td><td style="text-align: center;">무기 공격력</td><td style="text-align: center;"><span class="tc tc-blue">3시간</span></td></tr><tr style="height: 45px;"><td style="text-align: center;">이벤트 만찬</td><td style="text-align: center;">이벤트 재료</td><td style="text-align: center;"><span class="tc tc-red">최대 생명력</span></td><td style="text-align: center;">2시간</td></tr></tbody></table></div>
+<p><span style="letter-spacing: -0.01em;">일반 만찬은 생활 재료를 사용해 만들 수 있으며 무기 공격력 수치가 가장 높습니다.</span></p>
+<p><span style="letter-spacing: -0.01em;">피시방 만찬은 피시방 접속 시 지급되는 피시방 만찬 쿠폰을 사용해 만들 수 있으며 일반 만찬보다 무기 공격력이 낮지만 지속시간이 3시간으로 1시간 더 깁니다.</span></p>
+<p><span style="letter-spacing: -0.01em;">이벤트 만찬은 각종 이벤트 기간에만 만들 수 있는 만찬으로 이벤트 재료를 사용하기 때문에 골드가 들지 않지만 무기 공격력 대신 최대 생명력이 달려있습니다.</span></p>
+<h4>요리</h4>
+<div class="img-grid columns-4"><img src="images/0407.webp" alt="0407"><img src="images/0408.webp" alt="0408"><img src="images/0409.webp" alt="0409"><img src="images/0410.webp" alt="0410"></div>
+<p>요리는 중첩이 되지 않는 도핑 아이템으로 사망 시 효과가 제거됩니다.</p>
+<p>일반적으로 <b><span class="hl">거장의 채끝 스테이크</span></b>를 먹게 되고 마나 회복 보다는 공격 속도나 이동 속도가 필요한 특정 직업의 경우 와인이나 축복을 먹습니다.</p>
+<p>거장의 채끝 스테이크 가격이 비싸다보니 대용품으로 명인의 쫄깃한 꼬치구이를 먹기도 합니다.</p>
+<p>아제나의 축복이 있는 경우 명인의 허브 스테이크와 동급의 효과가 있어서 음식을 먹지 않기도 합니다.&nbsp;</p>
+<div class="img-grid columns-4"><br></div>
+<div class="img-grid columns-4"><br></div>
+<div class="img-grid columns-4"><br></div>
+<div class="img-grid columns-4"><br></div>
+<h3 id="곱3-곱3-1">곱3/곱3+1</h3>
+<p><img src="images/0402.webp" alt="0402"></p>
+<p>특정 레이드에서는 미리 지정한 자리에서 기믹을 수행하게 됩니다.</p>
+<p>이때 많은 경우에 개인별로 자리를 나눠서 기믹을 수행하게 되는데 이때 파티 번호순으로 자리를 정하는 방식입니다.</p>
+<p>본인 파티 번호를 기준으로 1파티는 파티번호*3 / 2파티는 파티번호*3+1 로 자리를 정하게 됩니다.</p>
+<p>예를들어 <span class="hl">2파티</span> <span class="hl hl-orange">2번</span> 플레이어는</p>
+<ol class="ig-calc"><li><span><span class="hl hl-orange">2번&nbsp;</span><b style="color: rgb(16, 36, 44); letter-spacing: -0.01em; display: inline !important;">2</b></span></li><li class="op">x</li><li><b>3</b></li><li class="op">+</li><li><span><span class="hl">2파티&nbsp;</span><b style="color: rgb(16, 36, 44); letter-spacing: -0.01em; display: inline !important;">1</b></span></li><li class="op">=</li><li class="res"><span><b style="letter-spacing: -0.01em; display: inline !important;">7시</b></span></li></ol>
+<p>이런식으로 자리를 정하게 됩니다.</p>
+<p>많은 레이드에서 사용하는 방식이니 미리 알아두고 본인 자리 잘 찾아갑시다.</p>
+<p>비슷한 방식으로 1왼2오(1파티 왼쪽 2파티 오른쪽) 같은게 있는데 레이드 공략 보다보면 자연스럽게 배울 수 있습니다.</p>
 </div>
         </main>
     </div>
@@ -302,7 +492,7 @@
                 <button id="topBtn" type="button">맨 위로</button>
             </li>
             <li>
-                <div class="update-date">최종 수정일: 2026. 11. 27 16:24</div>
+                <div class="update-date">최종 수정일: 2026. 12. 20 09:11</div>
             </li>
         </ul>
     </div>
@@ -337,7 +527,33 @@
                     try { localStorage.setItem('theme', next); } catch (e) { }
                 });
             }
-
+            /* ---- 사이드바: 현재 섹션 + 하위 목차가 한 화면에 다 보이도록 목차를 자동 스크롤 ---- */
+            var spineEl = document.querySelector('.sidebar .spine');
+            function scrollSpineBy(delta, smooth) {
+                if (!spineEl || !delta) return;
+                spineEl.scrollTo({ top: spineEl.scrollTop + delta, behavior: smooth ? 'smooth' : 'auto' });
+            }
+            function revealActiveSection(smooth) {
+                if (!spineEl) return;
+                var row = spineEl.querySelector('.spine-row.active');
+                var item = row && row.closest('.spine-item');
+                if (!item) return;
+                var r = item.getBoundingClientRect(), s = spineEl.getBoundingClientRect();
+                if (!s.height) return;
+                var pad = 8, delta = 0;
+                if (r.bottom > s.bottom - pad) delta = Math.min(r.bottom - s.bottom + pad, r.top - s.top); // 하위 목차 끝이 보이게 (섹션 제목이 위로 잘리지 않는 선까지만)
+                else if (r.top < s.top) delta = r.top - s.top;
+                scrollSpineBy(delta, smooth);
+            }
+            function keepSubLinkVisible(link) {
+                if (!spineEl || !link) return;
+                var r = link.getBoundingClientRect(), s = spineEl.getBoundingClientRect();
+                if (!s.height) return;
+                if (r.bottom > s.bottom - 8) scrollSpineBy(r.bottom - s.bottom + 8, true);
+                else if (r.top < s.top + 8) scrollSpineBy(r.top - s.top - 8, true);
+            }
+            revealActiveSection(false);
+            window.addEventListener('load', function () { revealActiveSection(false); });
             /* ---- 모바일 드로어 ---- */
             var drawerBtn = document.getElementById('drawerToggle');
             var drawerCloseBtn = document.getElementById('drawerClose');
@@ -346,6 +562,7 @@
                 document.body.classList.toggle('drawer-open', open);
                 if (scrim) scrim.hidden = !open;
                 if (drawerBtn) drawerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (open) revealActiveSection(false);
             }
             if (drawerBtn) drawerBtn.addEventListener('click', function () {
                 setDrawer(!document.body.classList.contains('drawer-open'));
@@ -382,11 +599,15 @@
                         current = headings[i];
                     }
                 }
+                var de = document.documentElement;
+                if (de.scrollHeight - de.clientHeight > 8 && (window.pageYOffset || de.scrollTop) + de.clientHeight >= de.scrollHeight - 4) current = headings[headings.length - 1];
                 var id = current ? current.getAttribute('id') : null;
                 if (id === activeId) return;
                 activeId = id;
                 tocLinks.forEach(function (link) {
-                    link.classList.toggle('active', !!id && link.getAttribute('href') === '#' + id);
+                    var on = !!id && link.getAttribute('href') === '#' + id;
+                    link.classList.toggle('active', on);
+                    if (on) keepSubLinkVisible(link);
                 });
                 if (crumbCurrent) {
                     crumbCurrent.textContent = current ? current.textContent.trim() : '';
@@ -443,7 +664,16 @@
                 if (chunks) return Promise.resolve();
                 return fetch('search-index.json').then(function (r) { return r.json(); })
                     .then(function (data) { chunks = data; })
-                    .catch(function () { chunks = []; });
+                    .catch(function () {
+                        // file:// 로 직접 열었을 때 등 fetch 가 막히면 <script> 로 불러온다
+                        return new Promise(function (resolve) {
+                            var sc = document.createElement('script');
+                            sc.src = 'search-index.js';
+                            sc.onload = function () { chunks = window.__SEARCH_INDEX || []; resolve(); };
+                            sc.onerror = function () { chunks = []; resolve(); };
+                            document.head.appendChild(sc);
+                        });
+                    });
             }
             function openSearch() {
                 if (!dialog || typeof dialog.showModal !== 'function') return;
@@ -542,45 +772,36 @@
             /* ---- 맨 위로 ---- */
             var topBtn = document.getElementById('topBtn');
             if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+            /* ---- 모바일: 아래로 스크롤하면 상단 버튼(☰/테마) 숨김, 위로 올리면 표시 ---- */
+            (function () {
+                var lastY = window.pageYOffset || 0, ticking = false;
+                function update() {
+                    var y = window.pageYOffset || 0, d = y - lastY;
+                    if (y < 80) document.body.classList.remove('ui-hide');          // 맨 위 근처에서는 항상 표시
+                    else if (d > 8) document.body.classList.add('ui-hide');          // 아래로
+                    else if (d < -8) document.body.classList.remove('ui-hide');      // 위로
+                    if (Math.abs(d) > 8 || y < 80) lastY = y;
+                    ticking = false;
+                }
+                window.addEventListener('scroll', function () {
+                    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+                }, { passive: true });
+            })();
         })();
     </script>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-    // 1. 이미지 경로만 배열로 관리 (파일명이 곧 직업명)
-    const supporters = [
-        "images/class/b/바드.png",
-        "images/class/b/홀리나이트.png",
-        "images/class/b/도화가.png",
-        "images/class/b/발키리.png"
-    ];
+    // 직업 이미지: images/class/ 아래 폴더 b(서포터), a(딜러). 파일명이 곧 직업명
+    const supporters = ["바드", "홀리나이트", "도화가", "발키리"]
+        .map(n => `images/class/b/${n}.webp`);
 
     const dealers = [
-        "images/class/a/가디언나이트.png",
-        "images/class/a/건슬링어.png",
-        "images/class/a/기공사.png",
-        "images/class/a/기상술사.png",
-        "images/class/a/데모닉.png",
-        "images/class/a/데빌헌터.png",
-        "images/class/a/디스트로이어.png",
-        "images/class/a/리퍼.png",
-        "images/class/a/배틀마스터.png",
-        "images/class/a/브레이커.png",
-        "images/class/a/블래스터.png",
-        "images/class/a/블레이드.png",
-        "images/class/a/서머너.png",
-        "images/class/a/소서리스.png",
-        "images/class/a/소울이터.png",
-        "images/class/a/스카우터.png",
-        "images/class/a/스트라이커.png",
-        "images/class/a/슬레이어.png",
-        "images/class/a/아르카나.png",
-        "images/class/a/워로드.png",
-        "images/class/a/인파이터.png",
-        "images/class/a/창술사.png",
-        "images/class/a/호크아이.png",
-        "images/class/a/환술사.png"
-    ];
+        "가디언나이트", "건슬링어", "기공사", "기상술사", "데모닉", "데빌헌터",
+        "디스트로이어", "리퍼", "배틀마스터", "브레이커", "블래스터", "블레이드",
+        "서머너", "소서리스", "소울이터", "스카우터", "스트라이커", "슬레이어",
+        "아르카나", "워로드", "인파이터", "창술사", "호크아이", "환수사"
+    ].map(n => `images/class/a/${n}.webp`);
 
     // 배너 랜더링 함수
     function renderBanner(containerId, list, count) {
@@ -604,16 +825,19 @@ document.addEventListener("DOMContentLoaded", function() {
         }).join("");
     }
 
-    // 실행 (서포터 4개, 딜러 4개 추출)
+    // 실행: 모바일(800px 이하)은 각 4개, PC는 서포터 4개 / 딜러 18개
+    const isMobile = window.matchMedia("(max-width: 800px)").matches;
     renderBanner("supporterbanner", supporters, 4);
-    renderBanner("dealerbanner", dealers, 18);
+    renderBanner("dealerbanner", dealers, isMobile ? 4 : 18);
 });
 </script>
 
-<!-- 이미지 확대용 모달 오버레이 -->
-<div id="imageModal" class="img-modal" onclick="closeImageModal()">
-  <span class="img-modal-close">&times;</span>
-  <img class="img-modal-content" id="modalImage" alt="확대된 이미지">
+
+<!-- 이미지 확대용 모달 오버레이 (두 손가락 확대 / 두 번 탭 / 끌어서 이동) -->
+<div id="imageModal" class="img-modal">
+  <span class="img-modal-close" id="imgModalClose" aria-label="닫기">&times;</span>
+  <img class="img-modal-content" id="modalImage" alt="확대된 이미지" draggable="false">
+  <div class="img-modal-hint">두 번 탭하거나 두 손가락으로 확대</div>
 </div>
 
 <script>
@@ -621,6 +845,8 @@ document.addEventListener("DOMContentLoaded", function() {
   document.addEventListener('DOMContentLoaded', () => {
     const images = document.querySelectorAll('main img, .content img');
     images.forEach(img => {
+      // 링크(사이트카드 등) 안의 이미지는 확대하지 않고 링크만 열리게 함
+      if (img.closest('a')) return;
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', () => {
         openImageModal(img.src);
@@ -628,24 +854,94 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   });
 
-  function openImageModal(src) {
-    const modal = document.getElementById('imageModal');
-    const modalImg = document.getElementById('modalImage');
-    modal.style.display = 'flex';
-    modalImg.src = src;
-    document.body.style.overflow = 'hidden'; // 배경 스크롤 방지
-  }
+  (function () {
+    var modal = document.getElementById('imageModal');
+    var img = document.getElementById('modalImage');
+    var closeBtn = document.getElementById('imgModalClose');
+    var MAX = 6, s = 1, tx = 0, ty = 0, pts = new Map(), pinch = null, drag = null, lastTap = 0, pushed = false;
 
-  function closeImageModal() {
-    const modal = document.getElementById('imageModal');
-    modal.style.display = 'none';
-    document.body.style.overflow = 'auto'; // 스크롤 원복
-  }
+    function apply() { img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')'; }
+    function clampPan() {
+      var mx = Math.max(0, (img.offsetWidth * s - window.innerWidth) / 2);
+      var my = Math.max(0, (img.offsetHeight * s - window.innerHeight) / 2);
+      tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+      if (s <= 1) { tx = 0; ty = 0; }
+    }
+    // (cx, cy) 화면 좌표 지점이 제자리에 있도록 배율 변경
+    function zoomAt(ns, cx, cy) {
+      ns = Math.max(1, Math.min(MAX, ns));
+      var ox = cx - window.innerWidth / 2, oy = cy - window.innerHeight / 2, r = ns / s;
+      tx = ox - (ox - tx) * r; ty = oy - (oy - ty) * r; s = ns; clampPan(); apply();
+    }
+    function reset() { s = 1; tx = 0; ty = 0; pts.clear(); pinch = null; drag = null; apply(); }
+    function hide() { modal.style.display = 'none'; document.body.style.overflow = 'auto'; reset(); }
+
+    window.openImageModal = function (src) {
+      reset(); img.src = src; modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden'; // 배경 스크롤 방지
+      try { history.pushState({ imgModal: 1 }, ''); pushed = true; } catch (e) { pushed = false; }   // 모바일 '뒤로가기'로 닫기
+      var h = modal.querySelector('.img-modal-hint'); if (h) { h.style.animation = 'none'; void h.offsetWidth; h.style.animation = ''; }
+    };
+    window.closeImageModal = function () {
+      if (modal.style.display !== 'flex') return;
+      if (pushed) { pushed = false; history.back(); } else hide();
+    };
+    window.addEventListener('popstate', function () { if (modal.style.display === 'flex') { pushed = false; hide(); } });
+
+    closeBtn.addEventListener('click', function (e) { e.stopPropagation(); closeImageModal(); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) closeImageModal(); });   // 어두운 배경을 누르면 닫기
+
+    img.addEventListener('pointerdown', function (e) {
+      img.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, t: Date.now(), type: e.pointerType });
+      if (pts.size === 2) {
+        var a = Array.from(pts.values()); drag = null;
+        pinch = { d: Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y), s: s };
+      } else if (pts.size === 1) drag = { x: e.clientX, y: e.clientY, tx: tx, ty: ty };
+    });
+    img.addEventListener('pointermove', function (e) {
+      var p = pts.get(e.pointerId); if (!p) return; p.x = e.clientX; p.y = e.clientY;
+      if (pts.size === 2 && pinch) {
+        var a = Array.from(pts.values()), d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
+        zoomAt(pinch.s * d / pinch.d, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2);
+      } else if (pts.size === 1 && drag && s > 1) {
+        tx = drag.tx + (e.clientX - drag.x); ty = drag.ty + (e.clientY - drag.y); clampPan(); apply();
+      }
+    });
+    function end(e) {
+      var p = pts.get(e.pointerId); if (!p) return; pts.delete(e.pointerId);
+      var moved = Math.hypot(p.x - p.sx, p.y - p.sy) > 8, quick = Date.now() - p.t < 350;
+      if (pts.size < 2) pinch = null;
+      if (pts.size === 1) { var q = Array.from(pts.values())[0]; drag = { x: q.x, y: q.y, tx: tx, ty: ty }; } else drag = null;
+      if (e.type !== 'pointerup' || moved || !quick || pts.size) return;
+      if (p.type === 'mouse') { if (s === 1) closeImageModal(); return; }      // PC: 이미지를 한 번 누르면 닫기 (기존 동작)
+      var now = Date.now();
+      if (now - lastTap < 300) { lastTap = 0; if (s > 1) { s = 1; tx = 0; ty = 0; apply(); } else zoomAt(2.5, e.clientX, e.clientY); }   // 두 번 탭: 확대/원래대로
+      else lastTap = now;
+    }
+    img.addEventListener('pointerup', end); img.addEventListener('pointercancel', end);
+    modal.addEventListener('wheel', function (e) { e.preventDefault(); zoomAt(s * (e.deltaY < 0 ? 1.2 : 1 / 1.2), e.clientX, e.clientY); }, { passive: false });
+  })();
 
   // ESC 키 누르면 모달 닫기
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeImageModal();
   });
+
+  // 모바일: PC 폭에 맞춰 넣어 둔 문장 중간의 줄바꿈(<br>)을 공백으로 바꿔서 화면 폭에 맞게 자연스럽게 줄바꿈
+  //  - 유지하는 경우: 연속 <br>(문단 나눔), 짧은 줄 뒤, 다음 줄이 목록 기호/번호로 시작, 표 안, <br class="keep">
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.matchMedia('(max-width: 800px)').matches) return;
+    var LIST_START = /^(?:[•·\-–—※▶▷▪■□◆◇○●★☆▲△▼▽→⇒\[(]|[①-⑳]|\d+[.)]|[가-하][.)])/;
+    document.querySelectorAll('main p br, main li br, main blockquote br').forEach(function (br) {
+      if (br.classList.contains('keep') || br.closest('td, th, pre, code')) return;
+      var p = br.previousSibling, n = br.nextSibling;
+      if (!p || !n || p.nodeName === 'BR' || n.nodeName === 'BR') return;
+      var pt = (p.textContent || '').trim(), nt = (n.textContent || '').replace(/^\s+/, '');
+      if (pt.length < 10 || !nt || LIST_START.test(nt)) return;
+      br.replaceWith(document.createTextNode(' '));
+    });
+  });
+
   /* ---- 접고 펴는 카드 (.card.fold) : _scripts.html 의 기존 IIFE 안, 테마 토글 위쪽 등에 붙여넣기 ---- */
 document.documentElement.classList.add('fold-ready');
 /* ---- 카드 전체 접기/펴기 버튼 (맨 위로 버튼 위에 자동 추가, 접기카드가 없는 페이지에선 안 나타남) ---- */
@@ -719,7 +1015,293 @@ syncFoldAll();
 })();
 
 </script>
+<script>
+/* ---- 모바일 하단 바: 이전 섹션 / (카드 접기) / 맨 위로 / 다음 섹션 ----
+   사이드바 목차(.spine-row) 순서에서 이전·다음을 찾으므로 빌더 수정이 필요 없다.
+   _scripts.html 파일의 맨 끝에 붙여넣기. 카드 접기 버튼은 위 스크립트가 먼저 넣어 둔다. */
+(function () {
+    var list = document.querySelector('.fixed-bottom-ui ul');
+    var top = document.getElementById('topBtn');
+    if (!list || !top) return;
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.sidebar .spine-row'));
+    var idx = rows.findIndex(function (r) { return r.classList.contains('active'); });
+    // 소개 페이지(idx=-1)는 이전 없음 / 다음=첫 섹션, 첫 섹션의 이전=첫 화면
+    var prev = idx > 0 ? rows[idx - 1] : null;
+    var next = idx < rows.length - 1 ? rows[idx + 1] : null;
+    var prevHref = prev ? prev.getAttribute('href') : (idx === 0 ? 'index.html' : null);
+    function labelOf(r, fallback) {
+        var l = r && r.querySelector('.spine-label');
+        return l ? l.textContent.trim() : fallback;
+    }
+    function make(cls, text, href, title) {
+        var li = document.createElement('li');
+        var el = document.createElement(href ? 'a' : 'span');
+        el.className = 'fb-nav ' + cls; el.textContent = text;
+        if (href) { el.href = href; el.title = title; el.setAttribute('aria-label', title); }
+        else el.setAttribute('aria-disabled', 'true');
+        li.appendChild(el); return li;
+    }
+    list.insertBefore(make('fb-prev', '이전', prevHref, '이전: ' + (prev ? labelOf(prev) : '첫 화면')), list.firstChild);
+    // 접기 카드가 없는 페이지: 카드 접기 자리에 비활성(회색) 버튼을 둔다
+    if (!document.getElementById('foldAllBtn')) {
+        var off = make('fb-fold', '카드 접기', null, '');
+        list.insertBefore(off, list.firstChild.nextSibling);
+    }
+    var topLi = top.closest('li');
+    topLi.parentNode.insertBefore(make('fb-next', '다음', next ? next.getAttribute('href') : null, '다음: ' + labelOf(next, '')), topLi.nextSibling);
+})();
+</script>
+<script>
+/* ---- 모바일 추가 기능: 이미지 그리드 위치 점 + 글씨 크기 5단계 ----
+   _scripts.html 파일의 맨 끝에 붙여넣기. */
+(function () {
+    /* 1) 이미지·사이트 카드 그리드 스와이프: 현재 장을 점으로 표시 (2장 이상일 때만) */
+    function initDots() {
+        document.querySelectorAll('main .img-grid, main .site-card-grid').forEach(function (g) {
+            var imgs = g.querySelectorAll(g.classList.contains('site-card-grid') ? 'a.site-card' : 'img');
+            if (imgs.length < 2 || g.nextElementSibling && g.nextElementSibling.classList.contains('swipe-dots')) return;
+            var dots = document.createElement('div');
+            dots.className = 'swipe-dots';
+            var many = imgs.length > 7;                       // 8장 이상이면 점 대신 '3 / 9' 숫자
+            if (many) dots.innerHTML = '<span class="swipe-dots-num"></span>';
+            else dots.innerHTML = Array.prototype.map.call(imgs, function () { return '<i></i>'; }).join('');
+            g.parentNode.insertBefore(dots, g.nextSibling);
+            var is = dots.querySelectorAll('i'), num = dots.querySelector('.swipe-dots-num');
+            function sync() {
+                var left = g.scrollLeft, best = 0, bd = 1e9;
+                Array.prototype.forEach.call(imgs, function (im, i) {
+                    var d = Math.abs(im.offsetLeft - g.offsetLeft - parseFloat(getComputedStyle(g).paddingLeft) - left);
+                    if (d < bd) { bd = d; best = i; }
+                });
+                if (g.scrollLeft + g.clientWidth >= g.scrollWidth - 2) best = imgs.length - 1;   // 끝까지 넘겼으면 마지막
+                is.forEach(function (d, i) { d.classList.toggle('on', i === best); });
+                if (num) num.textContent = (best + 1) + ' / ' + imgs.length;
+            }
+            g.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
+            sync();
+        });
+    }
+    initDots();
 
+    /* 2) 글씨 크기: html[data-fs="0..4"] (기본 1), 선택값은 이 기기에 저장 */
+    var LABELS = [13, 15, 17, 19, 22];
+    var cur = 1;
+    try { var s = parseInt(localStorage.getItem('fs'), 10); if (s >= 0 && s <= 4) cur = s; } catch (e) { }
+    var root = document.documentElement;
+    function apply(n, save) {
+        cur = n;
+        if (n === 1) root.removeAttribute('data-fs'); else root.setAttribute('data-fs', String(n));
+        panel.querySelectorAll('button').forEach(function (b, i) { b.classList.toggle('on', i === n); b.setAttribute('aria-pressed', i === n ? 'true' : 'false'); });
+        if (save) { try { localStorage.setItem('fs', String(n)); } catch (e) { } }
+    }
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'fs-btn'; btn.setAttribute('aria-label', '글씨 크기 조절'); btn.textContent = 'Aa';
+    var panel = document.createElement('div');
+    panel.className = 'fs-panel'; panel.setAttribute('role', 'group'); panel.setAttribute('aria-label', '글씨 크기');
+    ['아주 작게', '작게(기본)', '크게', '더 크게', '아주 크게'].forEach(function (t, i) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = '가'; b.title = t; b.setAttribute('aria-label', '글씨 크기: ' + t);
+        b.style.fontSize = LABELS[i] + 'px';
+        b.addEventListener('click', function () { apply(i, true); });
+        panel.appendChild(b);
+    });
+    btn.addEventListener('click', function (e) { e.stopPropagation(); panel.classList.toggle('open'); });
+    document.addEventListener('click', function (e) { if (!panel.contains(e.target)) panel.classList.remove('open'); });
+    window.addEventListener('scroll', function () { panel.classList.remove('open'); }, { passive: true });
+    document.body.appendChild(btn); document.body.appendChild(panel);
+    apply(cur, false);
+})();
+</script>
+
+<script>
+/* ---- 상단 바(섹션 이름 / 현재 소제목) + 목차 버튼 (sidebar_collapse_script.html 을 대체) ----
+   _scripts.html 파일의 맨 끝에 붙여넣기. 기존 sidebar_collapse_script 는 지우세요.
+   - 800px 이하(모바일): 목차 버튼 = 기존 드로어 열기/닫기
+   - 801px 이상: 목차 버튼 = 접기/펴기(본문이 밀림, 상태 저장). 접힌 상태에서 버튼에 마우스를 올리면 목차가 겹쳐서 잠깐 보임 */
+(function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('drawerToggle');
+    if (!toggle) return;
+    var desk = window.matchMedia('(min-width: 801px)');
+    var fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    try { if (localStorage.getItem('sideCollapsed') === '1') root.classList.add('side-collapsed'); } catch (e) { }
+
+    /* 바 만들기 */
+    var bar = document.createElement('div');
+    bar.className = 'topbar'; bar.id = 'topBar';
+    bar.innerHTML = '<div class="tb-title"><span class="tb-sec"></span><span class="tb-sub"></span></div>';
+    /* .container 안에 넣어야 목차(드로어)·버튼과 같은 층에서 겹침 순서가 맞는다 */
+    var host = document.querySelector('.container') || document.body;
+    host.insertBefore(bar, host.firstChild);
+    var title = bar.querySelector('.tb-title'), secEl = bar.querySelector('.tb-sec'), subEl = bar.querySelector('.tb-sub');
+
+    var row = document.querySelector('.spine-row.active');
+    var secText;
+    if (row) {
+        var bd = row.querySelector('.spine-badge'), lb = row.querySelector('.spine-label');
+        secText = ((bd ? bd.textContent.trim() + ' ' : '') + (lb ? lb.textContent.trim() : '')).trim();
+    }
+    if (!secText) secText = (document.title || '').split(/\s[|·\-–—]\s/)[0].trim();
+    secEl.textContent = secText;
+
+    /* 지금 읽는 소제목 */
+    var heads = Array.prototype.slice.call(document.querySelectorAll('main.main-content h2[id]'));
+    var cur = null, ticking = false;
+    function syncSub() {
+        ticking = false;
+        var limit = bar.offsetHeight + 40, c = null;
+        for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top <= limit) c = heads[i]; }
+        /* 페이지 맨 아래까지 내렸는데 마지막 카드가 짧아서 기준선까지 못 올라오는 경우: 마지막 소제목을 현재 위치로 */
+        var de = document.documentElement;
+        if (heads.length && de.scrollHeight - de.clientHeight > 8 && (window.pageYOffset || de.scrollTop) + de.clientHeight >= de.scrollHeight - 4) c = heads[heads.length - 1];
+        if (c === cur) return;
+        cur = c;
+        var t = c ? c.textContent.replace(/\s+/g, ' ').trim() : '';
+        subEl.textContent = t; title.classList.toggle('has-sub', !!t);
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(syncSub); } }, { passive: true });
+    window.addEventListener('resize', syncSub, { passive: true });
+    syncSub();
+
+    /* 목차 버튼 (801px 이상: 접기/펴기) */
+    function sync() { if (desk.matches) toggle.setAttribute('aria-expanded', root.classList.contains('side-collapsed') ? 'false' : 'true'); }
+    toggle.addEventListener('click', function (e) {
+        if (!desk.matches) return;                             // 모바일은 기존 드로어 코드가 처리
+        e.stopImmediatePropagation(); e.preventDefault();
+        var c = !root.classList.contains('side-collapsed');
+        root.classList.toggle('side-collapsed', c);
+        root.classList.remove('side-peek');
+        try { localStorage.setItem('sideCollapsed', c ? '1' : '0'); } catch (er) { }
+        setTimeout(function () { document.body.classList.remove('drawer-open'); }, 0);   // 기존 드로어 코드가 먼저 실행됐을 경우 대비
+        sync();
+    }, true);
+
+    /* 마우스를 올리면 겹쳐서 보기 (마우스가 있는 기기에서만) */
+    var sidebar = document.querySelector('.sidebar'), tIn = null, tOut = null;
+    function peekOn() { clearTimeout(tOut); if (!tIn) tIn = setTimeout(function () { tIn = null; if (desk.matches && root.classList.contains('side-collapsed')) root.classList.add('side-peek'); }, 150); }
+    function peekOff() { clearTimeout(tIn); tIn = null; clearTimeout(tOut); tOut = setTimeout(function () { root.classList.remove('side-peek'); }, 250); }
+    function keep() { clearTimeout(tOut); }
+    if (sidebar) {
+        toggle.addEventListener('mouseenter', function () { if (fine.matches) peekOn(); });
+        toggle.addEventListener('mouseleave', function () { if (fine.matches) peekOff(); });
+        sidebar.addEventListener('mouseenter', function () { if (fine.matches) keep(); });
+        sidebar.addEventListener('mouseleave', function () { if (fine.matches) peekOff(); });
+    }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') root.classList.remove('side-peek'); });
+    var onMq = function () { root.classList.remove('side-peek'); if (desk.matches) { document.body.classList.remove('drawer-open'); var sc = document.getElementById('drawerScrim'); if (sc) sc.hidden = true; } sync(); };
+    if (desk.addEventListener) desk.addEventListener('change', onMq); else desk.addListener(onMq);
+    sync();
+})();
+</script>
+<style id="site-events-css">
+.ev-rail,.ev-btn{display:none}
+@media (min-width:801px){
+  :root{--ev-w:340px}
+  /* 상단 바 오른쪽의 '진행 중인 이벤트' 버튼 (바 안에 들어간 납작한 버튼) */
+  .ev-btn{display:inline-flex;align-items:center;gap:7px;flex:none;margin-left:auto;height:var(--ctl-size,36px);padding:0 10px;border:0;border-radius:8px;background:transparent;
+    color:var(--text);font-family:var(--font-body);font-size:.85rem;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .ev-btn::before{content:"";width:18px;height:18px;background:currentColor;
+    -webkit-mask:var(--ico-gift) center/contain no-repeat;mask:var(--ico-gift) center/contain no-repeat}
+  .ev-btn:active,.ev-btn[aria-pressed="true"]{background:var(--surface-2)}
+  .ev-n{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--surface-2);color:var(--text-muted);font-size:.72rem;line-height:18px;text-align:center}
+  .ev-btn[aria-pressed="true"] .ev-n{background:var(--surface);}
+  /* 오른쪽 패널: 바 아래부터 화면 끝까지, 테두리만 있는 평평한 패널 */
+  .ev-rail{display:flex;flex-direction:column;position:fixed;top:var(--bar-h,44px);right:0;bottom:0;width:var(--ev-w);z-index:30;
+    background:var(--surface);border-left:1px solid var(--border);
+    visibility:hidden;transform:translateX(100%);transition:transform .2s ease,visibility 0s linear .2s}
+  html.ev-open .ev-rail{visibility:visible;transform:none;transition:transform .2s ease}
+  .ev-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 12px 10px 16px}
+  .ev-head b{font-size:.9rem;color:var(--text)}
+  .ev-x{flex:none;width:28px;height:28px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--text-muted);cursor:pointer;
+    -webkit-mask:none;position:relative}
+  .ev-x::before{content:"";position:absolute;inset:0;margin:auto;width:16px;height:16px;background:currentColor;
+    -webkit-mask:var(--ico-x) center/contain no-repeat;mask:var(--ico-x) center/contain no-repeat}
+  .ev-x:active{background:var(--surface-2)}
+  .ev-list{display:flex;flex-direction:column;gap:10px;flex:1;min-height:0;overflow-y:auto;padding:2px 16px 20px;
+    scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+  .ev-list::-webkit-scrollbar{width:6px}
+  .ev-list::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+  /* 열려 있는 동안 오른쪽 아래 '맨 위로' 상자는 패널 왼쪽으로 */
+  html.ev-open:has(#evRail) .fixed-bottom-ui{right:calc(var(--ev-w) + var(--sp-5))}
+}
+@media (min-width:801px) and (max-width:1499px){
+  html.ev-open .ev-rail{box-shadow:-8px 0 24px rgba(0,0,0,.18)}      /* 폭이 좁으면 본문을 밀지 않고 위에 겹침 */
+}
+@media (min-width:1500px){
+  html.ev-open:has(#evRail){--right-w:var(--ev-w)}                    /* 본문이 (목차·패널을 뺀) 남은 영역의 가운데로 */
+}
+@media (max-width:800px){.ev-rail,.ev-btn{display:none!important}}
+:root{--ico-gift:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='8' width='18' height='4' rx='1'/%3E%3Cpath d='M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7'/%3E%3Cpath d='M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5'/%3E%3C/svg%3E");
+  --ico-x:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E")}
+.ev-card{position:relative;display:block;flex:none;border:1px solid var(--border);border-radius:6px;overflow:hidden;
+  background:var(--surface-2,var(--surface));text-decoration:none}
+.ev-card img{display:block;width:100%!important;max-width:none!important;height:auto;aspect-ratio:16 / 9;object-fit:cover;cursor:pointer}
+.ev-card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(6,10,20,.88) 0%,rgba(6,10,20,.55) 28%,rgba(6,10,20,0) 60%)}
+.ev-meta{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;padding:8px 10px}
+.ev-title{flex:1;min-width:0;font-size:.78rem;font-weight:700;line-height:1.3;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.ev-date{flex:none;font-size:.7rem;color:rgba(255,255,255,.88);white-space:nowrap;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+</style>
+<aside class="ev-rail" id="evRail" aria-label="진행 중인 이벤트"><div class="ev-head"><b>진행 중인 이벤트</b><button type="button" class="ev-x" id="evClose" aria-label="닫기"></button></div><div class="ev-list"><a class="ev-card" href="https://lostark.game.onstove.com/Promotion/Reservation/261202" target="_blank" rel="noopener noreferrer" data-start="2026-12-02T06:00:00" data-end="2026-12-23T06:00:00" title="로스트아크 &lt;신들의 전쟁&gt; 사전등록"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/banner/2026/13c839333fee4ce7973044aa9a9c8f4c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ev-meta"><span class="ev-title">로스트아크 &lt;신들의 전쟁&gt; 사전등록</span><span class="ev-date">12.02 ~ 12.23</span></span></a><a class="ev-card" href="https://lostark.game.onstove.com/Event/Package/261202" target="_blank" rel="noopener noreferrer" data-start="2026-12-02T06:00:00" data-end="2027-01-13T06:00:00" title="겨울의 추억 패키지"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/banner/2026/04968eb485504131891f902d5700e657.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ev-meta"><span class="ev-title">겨울의 추억 패키지</span><span class="ev-date">12.02 ~ 01.13</span></span></a></div></aside>
+<script>(function(){var r=document.getElementById('evRail');if(!r)return;
+var now=Date.now(),n=0;
+r.querySelectorAll('.ev-card').forEach(function(c){var s=Date.parse(c.getAttribute('data-start')+'+09:00'),e=Date.parse(c.getAttribute('data-end')+'+09:00');
+if((isNaN(s)||s<=now)&&(isNaN(e)||e>=now)){n++}else{c.remove()}});
+if(!n){r.remove();return}
+var root=document.documentElement,btn=null;
+function set(o,save){root.classList.toggle('ev-open',o);if(btn)btn.setAttribute('aria-pressed',o?'true':'false');if(save){try{localStorage.setItem('evOpen',o?'1':'0')}catch(e){}}}
+function mk(){var bar=document.getElementById('topBar');if(!bar||btn)return;
+btn=document.createElement('button');btn.type='button';btn.id='evBtn';btn.className='ev-btn';btn.setAttribute('aria-pressed','false');
+btn.innerHTML='<span>진행 중인 이벤트</span><span class="ev-n">'+n+'</span>';
+btn.addEventListener('click',function(){set(!root.classList.contains('ev-open'),true)});bar.appendChild(btn);set(root.classList.contains('ev-open'),false)}
+try{if(localStorage.getItem('evOpen')==='1')root.classList.add('ev-open')}catch(e){}
+document.getElementById('evClose').addEventListener('click',function(){set(false,true)});
+mk();if(!btn){window.addEventListener('load',mk)}})();</script>
+<style id="site-notice-css">
+#site-notice{--n-bg:var(--surface,#fff);--n-head:#EAF6F9;--n-line:var(--border,#CFE8ED);--n-acc:var(--accent,#0E7C90);--n-acc-h:var(--accent-hover,#0B6072);--n-on:#fff;--n-text:var(--text,#10242C);--n-muted:var(--text-muted,#4C7A8C);--n-box:#EFF8FA;--n-box-line:#BFE1E8;--n-box-t:#0B6072;--n-w-box:#FFF6E0;--n-w-line:#EBCB7A;--n-w-t:#8A5A00;--n-sec:#F1F8FA;--n-veil:rgba(16,36,44,.5);--n-shadow:0 18px 50px rgba(16,36,44,.3);
+position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:16px;background:var(--n-veil);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+html[data-theme="dark"] #site-notice{--n-bg:#121826;--n-head:#161E2E;--n-line:rgba(94,234,212,.2);--n-acc:#5EEAD4;--n-acc-h:#99F6E4;--n-on:#0A0E1A;--n-text:#E6EDF3;--n-muted:#8FA3B5;--n-box:rgba(94,234,212,.07);--n-box-line:rgba(94,234,212,.28);--n-box-t:#5EEAD4;--n-w-box:rgba(245,185,66,.09);--n-w-line:rgba(245,185,66,.4);--n-w-t:#F5B942;--n-sec:#1B2438;--n-veil:rgba(4,7,14,.72);--n-shadow:0 0 0 1px rgba(94,234,212,.1),0 18px 60px rgba(0,0,0,.65)}
+#site-notice.on{display:flex;animation:nfade .18s ease-out}
+#site-notice .nb{width:min(460px,100%);max-height:88vh;display:flex;flex-direction:column;background:var(--n-bg);color:var(--n-text);border:1px solid var(--n-line);border-radius:14px;box-shadow:var(--n-shadow);overflow:hidden;font-family:var(--font-body,system-ui,sans-serif);animation:nrise .22s cubic-bezier(.2,.8,.2,1)}
+#site-notice .nh{display:flex;align-items:center;gap:10px;padding:14px 16px 14px 20px;background:var(--n-head);border-bottom:1px solid var(--n-line)}
+#site-notice h2{flex:1;margin:0;padding:0;border:0;background:none;font-family:inherit;font-size:1.05rem;line-height:1.4;font-weight:700;color:var(--n-acc);letter-spacing:-.01em}
+#site-notice .x{flex:none;width:30px;height:30px;padding:0;border:0;border-radius:8px;background:none;color:var(--n-muted);font-size:20px;line-height:1;cursor:pointer}
+#site-notice .x:hover{background:var(--n-sec);color:var(--n-text)}
+#site-notice .nm{padding:16px 18px 4px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+#site-notice .bx{padding:14px 16px;border:1px solid var(--n-box-line);border-radius:10px;background:var(--n-box);font-size:.92rem;line-height:1.75}
+#site-notice .bx.warn{background:var(--n-w-box);border-color:var(--n-w-line)}
+#site-notice .bx h3{margin:0 0 8px;padding:0;border:0;background:none;font-family:inherit;font-size:1rem;line-height:1.4;font-weight:700;color:var(--n-box-t)}
+#site-notice .bx.warn h3{color:var(--n-w-t)}
+#site-notice .bx p{margin:0 0 8px}
+#site-notice .bx p:last-child,#site-notice .bx ul:last-child{margin-bottom:0}
+#site-notice .bx ul{margin:0 0 8px;padding:0;list-style:none}
+#site-notice .bx li{position:relative;margin:0 0 4px;padding-left:16px}
+#site-notice .bx li::before{content:"";position:absolute;left:2px;top:.75em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.6}
+#site-notice .bx b{font-weight:700}
+#site-notice .nf{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 18px 18px}
+#site-notice .nf button{font:inherit;font-family:inherit;font-size:.9rem;font-weight:700;padding:12px 8px;border-radius:10px;cursor:pointer;transition:background .15s,border-color .15s,transform .05s}
+#site-notice .nf button:active{transform:translateY(1px)}
+#site-notice button:focus-visible{outline:2px solid var(--n-acc);outline-offset:2px}
+#site-notice .ok{border:1px solid var(--n-acc);background:var(--n-acc);color:var(--n-on)}
+#site-notice .ok:hover{background:var(--n-acc-h);border-color:var(--n-acc-h)}
+#site-notice .never{border:1px solid var(--n-line);background:var(--n-sec);color:var(--n-text)}
+#site-notice .never:hover{border-color:var(--n-acc)}
+@keyframes nfade{from{opacity:0}to{opacity:1}}
+@keyframes nrise{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#site-notice.on,#site-notice .nb{animation:none}}
+</style><div id="site-notice" role="dialog" aria-modal="true" aria-label="공지"><div class="nb"><div class="nh"><h2>🔔 2부 업데이트 이후 내용 최신화 안내</h2><button type="button" class="x" aria-label="닫기">&times;</button></div><div class="nm"><div class="bx"><p>현재 2부 업데이트가 아직 진행되지 않아서 쇼케이스 내용을 바탕으로 작성하다보니 실제 업데이트와 틀린 부분이 있을 수 있습니다.</p><p>2부 업데이트 이후 새로 가이드를 만들어 배포할 예정이니 자세한 내용은 그걸 참고해주세요.</p></div></div><div class="nf"><button type="button" class="ok">확인</button><button type="button" class="never">다시 보지 않기</button></div></div></div><script>(function(){
+var N={"id": "mxvf1i17", "expires": "2026-12-31"},K='lostark-guide:notice:'+N.id,box=document.getElementById('site-notice');
+function get(s,k){try{return window[s].getItem(k)}catch(e){return null}}
+function set(s,k){try{window[s].setItem(k,'1')}catch(e){}}
+if(!box||get('localStorage',K)||get('sessionStorage',K))return;
+if(N.expires){var t=new Date();var d=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);if(d>N.expires)return;}
+function close(){box.classList.remove('on');document.removeEventListener('keydown',esc);}
+function esc(e){if(e.key==='Escape'){set('sessionStorage',K);close();}}
+box.classList.add('on');document.addEventListener('keydown',esc);
+var c=function(){set('sessionStorage',K);close();};box.querySelector('.ok').onclick=c;box.querySelector('.x').onclick=c;box.addEventListener('mousedown',function(e){if(e.target===box)c();});
+box.querySelector('.never').onclick=function(){set('localStorage',K);set('sessionStorage',K);close();};
+})();</script>
 </body>
 
 </html>

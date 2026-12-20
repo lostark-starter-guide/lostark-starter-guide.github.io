@@ -4,17 +4,20 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>6. 일일 콘텐츠 | 2026 로아온 윈터 뉴비/복귀 가이드</title>
+    <title>6. 동료 시스템 | 2026 로아온 윈터 뉴비·복귀 가이드</title>
     <!-- no-flash theme: MUST run before stylesheet so dark readers never see a white flash on navigation -->
-     <!-- 파비콘: 로아 공식 아이콘 -->
-    <link rel="icon" href="https://cdn-lostark.game.onstove.com/2018/obt/assets/images/common/icon/favicon.ico?v=20260918100221">
+     <!-- 파비콘 -->
+    <link rel="icon" href="images/favicon.ico" sizes="48x48">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.webp">
+
 
     <!-- 링크 공유 미리보기 (카카오톡/디스코드/트위터 등) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="6. 일일 콘텐츠 | 2026 로아온 윈터 뉴비/복귀 가이드" />
+    <meta property="og:title" content="6. 동료 시스템 | 2026 로아온 윈터 뉴비·복귀 가이드" />
     <meta property="og:description" content="로스트아크 뉴비·복귀 유저를 위한 2026 윈터 가이드" />
-    <meta property="og:image" content="https://n84jld3qhj.github.io/2026_winter_guide/images/og-image.png" />
-    <meta property="og:url" content="https://n84jld3qhj.github.io/2026_winter_guide/" />
+    <meta property="og:image" content="https://lostark-starter-guide.github.io/images/og-image.webp" />
+    <meta property="og:url" content="https://lostark-starter-guide.github.io/" />
     <meta name="twitter:card" content="summary_large_image" />
     <script>
         (function () {
@@ -25,11 +28,13 @@
             } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
         })();
     </script>
+    <script>try{var d=document.documentElement;if(localStorage.getItem('sideCollapsed')==='1')d.classList.add('side-collapsed');if(localStorage.getItem('evOpen')==='1')d.classList.add('ev-open');var f=parseInt(localStorage.getItem('fs'),10);if(f>=0&&f<=4&&f!==1)d.setAttribute('data-fs',f)}catch(e){}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
     <link rel="stylesheet" href="style.css?v={{BUILD_DATE}}" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="957373b6-706b-4496-b6dc-1b9885507c8c"></script>
 </head>
 
 <body data-page="section">
@@ -44,7 +49,8 @@
             <div class="gnb__header">
         <h1 class="gnb__bi">
             <a href="index.html" class="gnb__bi-link">
-                <img src="images/bi-lostark.png" alt="Lostark">
+                <img class="bi-dark"  src="images/bi-lostark.webp"       alt="Lostark">
+                <img class="bi-light" src="images/bi-lostark-light.webp" alt="" aria-hidden="true">
             </a>
         </h1>
         <button class="drawer-close" id="drawerClose" aria-label="목차 닫기">✕</button>
@@ -53,19 +59,20 @@
                 <span class="search-ico" aria-hidden="true">🔍</span><span class="search-label">검색</span><kbd class="search-kbd">⌘K</kbd>
             </button>
             <div class="spine" aria-label="섹션 0–9">
-                <div class="spine-item"><a class="spine-row" href="section0.html" style="--tier: var(--tier-common)"><span class="spine-badge">00</span><span class="spine-label">2026 윈터 로아온 변경점</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section1.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">01</span><span class="spine-label">뉴비용 게임 소개</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section2.html" style="--tier: var(--tier-rare)"><span class="spine-badge">02</span><span class="spine-label">모베캠 가이드</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section0.html" style="--tier: var(--tier-common)"><span class="spine-badge">00</span><span class="spine-label">윈터 쇼케이스 주요 변경점</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section1.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">01</span><span class="spine-label">뉴비용 게임 소개 및 팁</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section2.html" style="--tier: var(--tier-rare)"><span class="spine-badge">02</span><span class="spine-label">아크 부스터</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section3.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">03</span><span class="spine-label">과금 요소</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section4.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">04</span><span class="spine-label">공식 게임 가이드</span></a></div>
                 <div class="spine-item"><a class="spine-row" href="section5.html" style="--tier: var(--tier-relic)"><span class="spine-badge">05</span><span class="spine-label">인게임 설정</span></a></div>
-                <div class="spine-item"><a class="spine-row active" href="section6.html" style="--tier: var(--tier-ancient)"><span class="spine-badge">06</span><span class="spine-label">일일 콘텐츠</span></a><div class="spine-subitems"><a class="page-toc-link" href="#모험가-의뢰">모험가 의뢰</a><a class="page-toc-link" href="#에포나-의뢰">에포나 의뢰</a><a class="page-toc-link" href="#생활">생활</a></div></div>
-                <div class="spine-item"><a class="spine-row" href="section7.html" style="--tier: var(--tier-esther)"><span class="spine-badge">07</span><span class="spine-label">주간 콘텐츠</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section8.html" style="--tier: var(--tier-common)"><span class="spine-badge">08</span><span class="spine-label">캘린더 콘텐츠</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section9.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">09</span><span class="spine-label">골드 수급처</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section10.html" style="--tier: var(--tier-rare)"><span class="spine-badge">10</span><span class="spine-label">스펙업</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section11.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">11</span><span class="spine-label">내실</span></a></div>
-                <div class="spine-item"><a class="spine-row" href="section12.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">12</span><span class="spine-label">외부 사이트</span></a></div>
+                <div class="spine-item"><a class="spine-row active" href="section6.html" style="--tier: var(--tier-ancient)"><span class="spine-badge">06</span><span class="spine-label">동료 시스템</span></a><div class="spine-subitems"><a class="page-toc-link" href="#동료-시스템-소개">동료 시스템 소개</a><a class="page-toc-link" href="#동료-획득">동료 획득</a><a class="page-toc-link" href="#동료-성장">동료 성장</a><a class="page-toc-link" href="#동료-레이드">동료 레이드</a><a class="page-toc-link" href="#동료-원정대">동료 원정대</a></div></div>
+                <div class="spine-item"><a class="spine-row" href="section7.html" style="--tier: var(--tier-esther)"><span class="spine-badge">07</span><span class="spine-label">일일 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section8.html" style="--tier: var(--tier-common)"><span class="spine-badge">08</span><span class="spine-label">주간 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section9.html" style="--tier: var(--tier-uncommon)"><span class="spine-badge">09</span><span class="spine-label">캘린더 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section10.html" style="--tier: var(--tier-rare)"><span class="spine-badge">10</span><span class="spine-label">골드 획득 콘텐츠</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section11.html" style="--tier: var(--tier-heroic)"><span class="spine-badge">11</span><span class="spine-label">스펙업</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section12.html" style="--tier: var(--tier-legendary)"><span class="spine-badge">12</span><span class="spine-label">내실</span></a></div>
+                <div class="spine-item"><a class="spine-row" href="section13.html" style="--tier: var(--tier-relic)"><span class="spine-badge">13</span><span class="spine-label">외부 사이트</span></a></div>
             </div>
             <div class="spine-progress" aria-hidden="true"><span id="progressBar"></span></div>
         </nav>
@@ -77,265 +84,41 @@
                 <span class="theme-ico theme-ico--sun" aria-hidden="true">☀</span>
                 <span class="theme-ico theme-ico--moon" aria-hidden="true">☾</span>
             </button>
-            <div class="chapter-head"><span class="chapter-chip" aria-hidden="true">06</span><h1 class="main-title" id="6-일일-콘텐츠">일일 콘텐츠</h1></div>
-
-<div class="card"><h2 id="모험가-의뢰">모험가 의뢰</h2>
-<p><img src="images/0298.png" alt="0298" width="1920" height="1080"></p>
-<p>2부 업데이트로 일일 숙제 방식이 크게 바뀌었습니다.</p>
-<p>1부에서는 캐릭터별로 일일 숙제(카던,가토)가 존재해서 매일 캐릭터별로 숙제를 해야 했지만</p>
-<p>2부에서는 원정대 단위로 의뢰를 수행하는 방식으로 변경됩니다.</p>
-<p>매일 같은 컨텐츠를 진행하는게 아니라 여러개의 컨텐츠가 선택지로 제공되며 그중에 원하는 컨텐츠를 일일 숙제로 진행하게 됩니다.</p>
-<p>원정대 내에서 총 5회의 의뢰를 완료하면, 그 이후부터는 빠르게 의뢰를 완료할 수 있는 수단이 제공되어 피로도가 완화될 것으로 기대됩니다.</p></div>
-
-
-
-
-
-
-
-
-
+            <header class="hero" style="--tier: var(--tier-ancient)"><img class="hero-img" src="images/VOYAGE_COMMON_2.png" alt="" fetchpriority="high"><div class="chapter-head"><span class="chapter-chip" aria-hidden="true">06</span><h1 class="main-title" id="6-동료-시스템">동료 시스템</h1></div></header>
 
 <div class="card fold">
-<h2 id="에포나-의뢰">에포나 의뢰</h2>
-<p><img alt="이미지 35" src="images/0035.png" width="1000" height="477"></p>
-<p><a href="https://lostark.game.onstove.com/GameGuide/Pages/%ED%80%98%EC%8A%A4%ED%8A%B8#h3-2">➡️ 에포나 의뢰</a>  </p>
-<p>에포나 의뢰는 정해진 주기를 기준으로 수행 정보가 초기화되며, 갱신 시점에 재진행이 가능한 주기형 퀘스트를 의미합니다.</p>
-<p>전투레벨 50 달성 후, 베른 성에서 '균열의 잔상' 퀘스트를 수행하다 보면 에포나 의뢰 콘텐츠가 개방됩니다.</p>
-<p>캐릭터 당 1일 최대 3개까지만 완료 가능하며, 매일 오전 6시에 완료 가능 수량과 진행 중인 의뢰 정보가 초기화됩니다.</p>
-<p>과거에는 에포나 의뢰를 통해 다양한 보상을 받을 수 있었지만 이제는 평판 보상 외에는 받을 수 없습니다.</p>
-<p>아크 패시브 포인트, 스킬 포인트, 능력치 증가 물약, 위대한 미술품, 감정표현, 호감도 아이템 등 다양한 평판 보상이 존재하는데 내실 관련 평판을 최우선으로 진행한 후 이후에는 필요한 보상을 찾아서 진행하시면 됩니다.</p>
+  <h2 id="동료-시스템-소개">동료 시스템 소개</h2>
+<p><img src="images/0436.webp" alt="0436"></p>
+  <p>동료 시스템은 2부의 핵심이 되는 시스템으로 다양한 NPC들을 동료로 영입해 싱글 플레이를 같이 하는 시스템입니다.</p>
+<p><br></p>
+<ol class="ig-flow"><li><b>동료 획득</b><span>모험가 의뢰를 통해 평판을 채우고 동료를 획득합니다.</span></li><li><b>동료 성장</b><span>성장 재료를 사용해 동료들을 성장시킵니다.</span></li><li><b>동료 콘텐츠 활용</b><span>성장시킨 동료들과 다양한 콘텐츠를 진행합니다.</span></li></ol>
 </div>
 
-<div class="card fold">
-<h2 id="생활">생활</h2>
-<p><img alt="이미지 36" src="images/0036.png" width="1920" height="1080"></p>
-<p><a href="https://lostark.game.onstove.com/GameGuide/Pages/%EC%83%9D%ED%99%9C%20%ED%99%9C%EB%8F%99">➡️ 생활</a></p>
-<p>생활은 생명의 기운을 소모해서 생활 재료를 얻을 수 있는 콘텐츠입니다.</p>
-<p>생활을 통해 얻은 생명의 결정을 사용해 영지에서 제작을 통해 아이템을 만들어 판매해서 골드를 벌 수 있습니다.</p>
-<details><summary>2부 생활 시스템 개편 사항</summary><p></p>
-<ul><li>생활 시스템이 개편되며 기존 식물채집, 벌목, 채광, 수렵, 낚시, 고고학으로 구분된 6종의 생활 레벨이 <span style="color: rgb(117, 4, 251);">하나의 생활 레벨로 통합</span>됩니다.<ul><li>기존 6종의 생활 경험치는 모두 합산되며, 합산된 경험치를 기준으로 통합 생활 레벨이 적용됩니다.<br><br></li></ul></li><li>기존 생활 재료가<span style="color: rgb(117, 4, 251);">&nbsp;'생명의 결정'으로 통합</span>되어, 어떤 생활 활동을 하더라도 생명의 결정을 획득하게 됩니다.</li><li>생활 스킬이 간소화되며, 일부 생활 스킬 및 생활 미니게임이 제거됩니다.</li><li>생활 시스템 개편에 따라 생활 스킬별 생명의 기운 소비량이 조정됩니다.</li><li>생활 시스템 개편에 따라 생활 재료를 사용하는 일부 제작 레시피가 제거됩니다.</li><li>생활 티어가 제거됩니다.<ul><li>생활 티어 제거에 따라 일반 지역의 채집물이 생명의 결정으로 변경되며, 원정대 영지 농장의 채집물도 생명의 결정(귀속)으로 변경됩니다.</li><li>기존 생활 티어 연구에 사용한 연구 비용은 환급됩니다.<br><br></li></ul></li><li>생활 시스템 개편에 따라 생활 도구가 제거됩니다.<ul><li>기존에 보유한 생활 도구 중 <span style="color: rgb(117, 4, 251);">전설 및 유물 등급 생활 도구</span>는 교체 지급 기준에 따라 <span style="color: rgb(117, 4, 251);">각 대상 아이템별 1개에 한해 골드로 교체 지급</span>됩니다.<br>※ 동일 지급 기준에 해당하는 생활 도구를 여러 개 보유한 경우, 추가 보유분은 교체 지급되지 않습니다.<br><br></li></ul></li><li>생활 시스템 개편에 따라 사용할 수 없는 재료 및 생활 관련 아이템은 종류에 따라 제거되거나 신규 아이템이 지급됩니다.<ul><li>기존에 보유한 생활 재료는 제거되며, 일부 재료는 재료별 거래소 환산 기준에 따라 생명의 결정으로 교체 지급됩니다.</li><li>아래 아이템은 기존 아이템과 귀속 상태가 동일한 생명의 결정으로 교체 지급됩니다.<ul><li>생활 도구 제작 키트, 생활 도구 복원 키트, 도구 제작 부품, 전설 등급 미만의 생활 도구<br><br></li></ul></li><li>기존 생활 부적 및 부적 상자는 동일한 등급의 신규 카드로 교체 지급됩니다.<br>※ 기존 생활의 부적 효과는 생활 카드 세트의 수집 효과로 이전됩니다.<br><br></li><li>이외에 사용처가 사라지는 생활 관련 아이템 중 보상 대상은 정해진 기준에 따라 생명의 결정으로 교체 지급됩니다.</li><li>별도의 교체 지급 대상으로 지정되지 않은 기존 생활 관련 아이템은 제거됩니다.</li></ul></li></ul>
-<p></p></details>
-  
-<p>2부 업데이트로 진행 방식이나 보상이 크게 바뀌었습니다.</p>
-<p>1부에는 생활 종류별로 생활 레벨이 따로 존재하거나 생활 도구 옵션별로 획득할 수 있는 보상량이 달랐습니다.</p>
-<p>또 생활 종류별로 획득할 수 있는 보상이 다르고 만들 수 있는 아이템 종류가 달랐기 때문에 더 효율적인 생활을 골라서 진행하는게 좋았습니다.</p>
-<p>하지만 2부에서는 여러 요소들을 삭제하거나 통합하여 간소화를 진행했고 생활 종류별로 보상에서 차이가 없게끔 최대한 통일한 상태입니다.</p>
-<div class="site-card-grid columns-2" style="width: 100%; max-width: 100%;">
-  <a class="site-card" href="https://lostgld.com/" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image site-card-image--empty">↗</div>
-    <div class="site-card-body">
-      <div class="site-card-title">로스트골드 - 효율적인 골드 수급·소비</div>
-      <div class="site-card-domain">lostgld.com</div>
-      <div class="site-card-desc">로스트아크 재화 수급 계산기</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  
-  
-  
-  
-  <a class="site-card" href="https://www.loawhat.com/" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image site-card-image--empty">↗</div>
-    <div class="site-card-body">
-      <div class="site-card-title">로면뭐하니 - 로스트아크 효율 계산기</div>
-      <div class="site-card-domain">www.loawhat.com</div>
-      <div class="site-card-desc">효율적인 로생을 위한 사이트</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  
-  
-</div>
-<p>저 사이트들은 1부 기준으로 생활 관련 정보를 얻을 수 있는 사이트였습니다.</p>
-<p>다만 2부 업데이트 이후 유지 보수를 진행할지는 모르겠습니다.</p>
-<h3 id="추천-생활-스킬">추천 생활 스킬</h3>
-<div class="img-grid columns-3" style="width: 100%; max-width: 100%;"><img src="images/icon_생활.png" alt="icon_생활" width="354" height="59"></div>
-<p>위에서도 언급했지만 1부에는 생활 종류별로 보상 기대치가 달라서 효율적인 생활을 찾아서 진행했습니다.</p>
-<p>하지만 2부에서 생활을 통해 얻을 수 있는 보상을 모두 생활 포인트로 통일하였고 생활별 스킬을 평준화했기 때문에 이제는 원하는 생활을 하셔도 무방합니다.</p>
-<h3 id="도약의-정수">도약의 정수</h3>
-<p><img alt="이미지 194" src="images/0194.png" width="342" height="318"></p>
-<p>도약의 정수는 생활의 정수 소비량을 2배로 증가시키는 대신 보상을 2번 획득하는 아이템입니다.</p>
-<p>똑같은 보상을 2배로 획득하는게 아니라 보상 획득 기회가 2번이 되는거라 방식이 약간 다릅니다.</p>
-<p>소모되는 생기 대비 보상은 동일하기 때문에 생기를 쓸 시간이 없으신 분들만 사용하시면 됩니다.</p>
-<p>로아샵에서 크리스탈로 구매하는것 보다는 아제나의 축복 보상으로 얻는게 더 효율이 좋습니다.</p>
-<h3 id="식물-채집">식물 채집</h3>
-<p><img alt="이미지 37" src="images/0037.png" width="950" height="430"></p>
+<div class="card fold"><h2 id="동료-획득">동료 획득</h2>
+<p><img src="images/0445.webp" alt="0445"></p>
+<p>일일 콘텐츠인 모험가 의뢰를 진행하면 진행한 NPC의 평판이 올라가고 평판을 모두 채울 시 동료로 영입이 가능합니다.</p></div>
 
-<p>식물 채집은 다른 생활과 다르게 미니게임이 없습니다.</p>
-<p>
-대신 골든 핑거라는 버프를 유지하며 자동으로 추가 보상을 획득하는 방식입니다.</p>
-<p>다른 생활들과는 다르게 융화 재료를 만드는데 잘 쓰이지 않습니다.</p>
-<p>
-채집 재료는 대부분 정령의 가호를 만드는데 사용하기 때문에 아비도스 들꽃보다 다른 재료들이 더 많이 쓰입니다.</p>
-<p>그래서 그런지 신규 레이드 난이도가 높을수록 물약 소비량이 많아서 재료 가격이 올라가는 경향이 있습니다.</p>
-<p>식물 채집이 가능한 맵 2곳에서 카오스게이트가 열리기 때문에 항상 채널이 많고 식물 채집을 하는 유저가 많지 않아 경쟁은 거의 없는 편입니다.</p>
-<p>골든핑거 발동 시 채집 속도가 빨리지기는 하지만 기본 생기 소모량이 30이기 때문에 생기 소모 속도가 빠른편은 아닙니다.</p>
-<h3 id="채광">채광</h3>
-<p><img alt="이미지 38" src="images/0038.png" width="950" height="430"></p>
-<p>벌목과 비슷한 보상 종류를 갖는 생활이지만 벌목보다 유저수가 적고 배틀 아이템을 만드는데 필요한 재료가 있어 가격이 더 비쌉니다.</p>
-<p>빛나는 성스러운 폭탄을 제작할 수 있는데 가끔씩 신규 레이드에서 빛성폭이 필요한 기믹이 나오는 경우 재료 가격이 올라갑니다.</p>
-<p>채광이 가능한 맵에 채널이 적고 경쟁이 있다면 달빛 채광사 버프를 유지하기 어려워 효율이 떨어집니다.</p>
-<p>하는 사람이 적고 빛성폭 때문인지 재료 가격이 벌목보다 비싸기 때문에 동일 생기를 쓴다면 벌목보다 수익이 좋습니다. </p>
-<p>대신 생기 소모 속도는 벌목과는 비교할 수 없을 정도로 느립니다.</p>
-<h3 id="벌목">벌목</h3>
-<p><img alt="이미지 39" src="images/0039.png" width="950" height="430"></p>
-<p>시즌3 기준 유저들이 가장 많이 하는 생활입니다.</p>
-<p>벌목은 2인으로 진행할 경우 속도가 빨라지고 생기 소모량이 2배가 돼서 다른 생활이랑 비교도 안되게 빠르게 생기를 쓸 수 있습니다.</p>
-<p>희귀 재료인 '튼튼한 목재'는 원정대 영지에서 일반 재료로 교환이 가능하기 때문에 수익 저점이 높은 편입니다.</p>
-<p>그래서 시즌3 기준 대부분의 유저들이 벌목을 합니다.</p>
-<p>벌목이 가능한 맵 2곳에 카오스게이트가 열리기 때문에 채널이 항상 많지만 유저수도 많아서 경쟁이 있기는 합니다.</p>
-<p>같은 채널에 다른 사람들이 있다면 그냥 채널이동을 하는게 좋습니다.</p>
-<p>단점으로 깐부를 구할 때 쌀먹을 만날 확률이 높습니다. </p>
-<p>생명의 기운이 원정대 단위이기 때문에 다계정으로 쌀먹을 하는 사람들이 많은데 쌀먹 특성상 정신병자들이 많습니다.</p>
-<p>인벤 사사게에 벌목만 검색해봐도 로아에 미친 쌀먹 새끼들이 많다는걸 알 수 있는데 벌목을 하다보면 자주 만나게 됩니다.</p>
-<p>팁을 드리자면 깐부 구했는데 펫효과가 없다? 도망가십쇼. 자리 많은데 옆에서 시비건다? 그냥 채널이동 하십쇼. 진짜 로아에서 쌀먹하는 새끼들은 엮이면 피해만 봅니다.</p>
-<h3 id="수렵">수렵</h3>
-<p><img alt="이미지 40" src="images/0040.png" width="950" height="430"></p>
-<p>수렵 특성상 몹을 잡고 바로 갈무리를 하지 않아도 갈무리감이 일정 시간 남아있습니다.</p>
-<p>다른 생활들은 미니게임 기회 획득 후 영웅 등급 채집물을 찾는 순서로 미니게임을 진행합니다.</p>
-<p>하지만 수렵은 미리 영웅 등급 채집물을 잡은 후에 갈무리하지 않고 남겨뒀다가 미니게임 기회 획득 후 사용할 수 있습니다.</p>
-<p>다른 생활에 비해 미니게임을 영웅 등급에 털 수 있어서 수익이 조금 높게 잡힐 수 있습니다.</p>
-<p>낚시 재료와 함께 요리와 만찬에 재료를 사용하는데 레이드 난이도가 높은 경우 트라이 횟수가 많아지면&nbsp; 재료가 비싸지는 경우가 있습니다.</p>
-<p>얀의 길에 카오스게이트가 나오기 때문에 채널이 많고 유저수가 많지 않아 경쟁은 거의 없는 편입니다. 생기 소모 속도는 빠른 편은 아닙니다.</p>
-<h3 id="고고학">고고학</h3>
-<p><img alt="이미지 41" src="images/0041.png" width="950" height="430"></p>
-<p>시즌3에는 벌목에 자리를 넘겨줬지만 시즌2까지는 독보적인 1위 생활이었습니다.</p>
-<p>아비도스 주둔지에서 고고학이 가능한데 카오스게이트가 나오는 구역에서 젠이 빨라서 그 구역만 뺑뺑이 돌아도 쉬지 않고 생기를 뺄 수 있습니다.</p>
-<p>생기 소모 속도는 벌목을 제외하면 가장 빠릅니다.</p>
-<p>하지만 희귀 재료가 가치가 없고 재료 가격이 다른 생활에 비해 싸기 때문에 추천을 드리지는 않습니다.</p>
-<p><img alt="이미지 42" src="images/0042.png" width="1021" height="61"></p>
-<p>생활 중 유일하게 제작 키트를 얻을 수 있습니다. 유물 등급 제작 키트의 경우 가격이 상당하기 때문에 이걸 노리고 고고학을 하기도 합니다.</p>
-<p>사소한거긴 한데 다른 생활들은 30레벨부터 미니게임이 가능하지만 고고학은 20레벨부터 가능합니다.</p>
-<h3 id="낚시">낚시</h3>
-<p><img alt="이미지 43" src="images/0043.png" width="950" height="430"></p>
-<p>낚시는 매크로 때문에 다른 생활에 비해 보상이 적습니다. 매크로가 어딨어? 라고 생각하신다면 레이크바 낚시터에 한번 가보십쇼.</p>
-<p>낚시는 내실용으로만 하는게 좋습니다.</p>
-<p>낚시는 경쟁이 없는 대신 생기 소모 속도가 매우 느립니다. </p>
-<p>재료 가격은 크게 비싸진 않지만 수렵과 마찬가지로 요리 가격이 올라가면 재료 가격이 같이 올라갑니다.</p>
-<h3 id="요약">요약</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">생활</th>
-<th style="text-align: left;">생기 소모</th>
-<th style="text-align: left;">경쟁 정도</th>
-<th style="text-align: left;">핵심 특징</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>벌목</strong></td>
-<td style="text-align: left;">매우 빠름</td>
-<td style="text-align: left;">보통</td>
-<td style="text-align: left;">가장 많이 하는 생활</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>고고학</strong></td>
-<td style="text-align: left;">빠름</td>
-<td style="text-align: left;">보통</td>
-<td style="text-align: left;">유물 키트 획득 가능</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>식물채집</strong></td>
-<td style="text-align: left;">보통</td>
-<td style="text-align: left;">낮음</td>
-<td style="text-align: left;">융화 재료보다는 물약 만드는데 사용</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>수렵</strong></td>
-<td style="text-align: left;">보통</td>
-<td style="text-align: left;">낮음</td>
-<td style="text-align: left;">요리 가격에 따라 재료값이 올라가기도 함</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>채광</strong></td>
-<td style="text-align: left;">보통</td>
-<td style="text-align: left;">낮음</td>
-<td style="text-align: left;">빛성폭 가격에 따라 재료값이 올라가기도 함</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>낚시</strong></td>
-<td style="text-align: left;">매우 느림</td>
-<td style="text-align: left;">없음</td>
-<td style="text-align: left;">수익 적음. 내실용으로만</td>
-</tr>
-</tbody>
-</table>
-<h3 id="vs">재료 직접 판매 vs 영지 제작</h3>
-<p><img alt="이미지 44" src="images/0044.png" width="925" height="570"></p>
-<p>영지에서 생활 재료를 사용해 융화 재료나 배틀 아이템을 제작할 수 있습니다.</p>
-<p>영지 제작 시 세팅에 따라 수익이 큰 차이가 나게 됩니다. </p>
-<div class="site-card-grid columns-3">
-  <a class="site-card" href="https://lostgld.com/" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image site-card-image--empty">↗</div>
-    <div class="site-card-body">
-      <div class="site-card-title">로스트골드 - 효율적인 골드 수급·소비</div>
-      <div class="site-card-domain">lostgld.com</div>
-      <div class="site-card-desc">로스트아크 재화 수급 계산기</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://iloa.gg/tools/life" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image"><img src="images/sc_iloa-gg_8585b8.png" alt="" width="800" height="800"></div>
-    <div class="site-card-body">
-      <div class="site-card-title">생활 계산기 · 융화 재료 제작 · 생기 효율 | 일로아</div>
-      <div class="site-card-domain">iloa.gg</div>
-      <div class="site-card-desc">로스트아크 생활 계산기. 아비도스 · 상급 아비도스 융화 재료를 6개 생활 재료 중 무엇으로 만들면 가장 남는지 실시간 시세로 순위를 매기고, 살 묶음 · 가루 교환 횟수 · 남는 재료까지 알려 드려요. 생명의 기…</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://loatool.taeu.kr/" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image"><img src="images/sc_loatool-taeu-kr_4da0b6.png" alt="" width="800" height="420"></div>
-    <div class="site-card-body">
-      <div class="site-card-title">로아도구 - 로스트아크 실시간 정보 제공 사이트</div>
-      <div class="site-card-domain">loatool.taeu.kr</div>
-      <div class="site-card-desc">로스트아크의 편리한 도구, 로아도구입니다. 실시간 거래소 데이터를 바탕으로 비밀지도 계산, 제작 손익계산 등을 지원합니다.</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://loalogol.kr/life-master" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image"><img src="images/sc_loalogol-kr_59ec69.png" alt="" width="1200" height="630"></div>
-    <div class="site-card-body">
-      <div class="site-card-title">로아로골 | 로아 벌목 계산기 · 생활 효율</div>
-      <div class="site-card-domain">loalogol.kr</div>
-      <div class="site-card-desc">벌목 등 생활 콘텐츠의 시간당 수익과 아비도스 융화재료 제작 손익을 실시간 거래소 시세로 계산합니다. 목재 시세 추이도 함께 확인하세요.</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://lo4.app/tools/item-craft" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image"><img src="images/sc_lo4-app_df2054.png" alt="" width="1200" height="600"></div>
-    <div class="site-card-body">
-      <div class="site-card-title">아비도스 쌀산기 | LOALAB</div>
-      <div class="site-card-domain">lo4.app</div>
-      <div class="site-card-desc">로스트아크 생활 제작 수익을 계산하세요. 재료 가격을 입력하면 제작 비용과 수익을 분석할 수 있습니다.</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://www.loawhat.com/" target="_blank" rel="noopener noreferrer">
-    <div class="site-card-image site-card-image--empty">↗</div>
-    <div class="site-card-body">
-      <div class="site-card-title">로면뭐하니 - 로스트아크 효율 계산기</div>
-      <div class="site-card-domain">www.loawhat.com</div>
-      <div class="site-card-desc">효율적인 로생을 위한 사이트</div>
-    </div>
-    <div class="site-card-arrow">↗</div>
-  </a>
-  <a class="site-card" href="https://loaguard.com/abidos-craft" target="_blank" rel="noopener noreferrer">
-  <div class="site-card-image" style="pointer-events: none;"><img src="images/sc_loaguard-com_45ec09.webp" alt="" style="pointer-events: none"></div>
-  <div class="site-card-body">
-    <div class="site-card-title">LoaGuard 아비도스 융화재료 제작 계산기 · 제작 vs 구매 ·</div>
-    <div class="site-card-domain">loaguard.com</div>
-    <div class="site-card-desc">생활재료 시세로 아비도스 융화재료(일반·상급)를 직접 만드는 게 이득인지 사는 게 이득인지 계산합니다. 벌목·고고학·채광·식물채집·낚시·수렵 6계열을 활동력 효율 순으로 비교합니다.</div>
-  </div>
-  <div class="site-card-arrow">↗</div>
-</a>
-  
-</div>
+<div class="card fold"><h2 id="동료-성장">동료 성장</h2>
+<p><img src="images/0437.webp" alt="0437" style="letter-spacing: -0.01em;"></p>
+<p><img src="images/0438.webp" alt="0438"></p>
+<p>다양한 콘텐츠에서 동료 성장 재료를 획득하고 성장 재료를 사용해 동료를 성장시킬 수 있습니다.</p>
+<p>영웅 등급 이상의 동료들만 콘텐츠에서 사용이 가능하기 때문에 실제 사용하는 동료 NPC 위주로 성장을 진행하는게 좋습니다.</p></div>
 
+<div class="card fold"><h2 id="동료-레이드">동료 레이드</h2>
+<p><img src="images/0440.webp" alt="0440"></p>
 
-<p>이런 외부 사이트들에서 영지 제작 효율을 찾아보시고 재료를 직접 팔지 영지 제작 후 판매할지 결정하시면 되겠습니다.</p>
-</div>
+<p><img src="images/0441.webp" alt="0441"></p>
+<p><img src="images/0439.webp" alt="0439"></p>
+<p>성장시킨 동료 NPC와 싱글 콘텐츠를 진행할 수 있습니다.&nbsp;</p>
+<p>영웅 등급 이상 동료 NPC만 함께 플레이가 가능하며 동료 NPC들은 다양한 스킬들을 가지고 있고 자동으로 콘텐츠를 진행하게 됩니다.</p>
+<p>현재는 마스터 난이도까지의 엔드 콘텐츠와 가디언 프론티어를 진행할 수 있습니다.</p></div>
+
+<div class="card fold"><h2 id="동료-원정대">동료 원정대</h2>
+<p><img src="images/0442.webp" alt="0442"></p>
+
+<p>동료 NPC를 활용한 방치형 콘텐츠입니다.</p>
+<p>던전에 동료를 배치하면 동료 NPC들끼리 자동으로 던전을 진행하고 보상을 받을 수 있습니다.</p>
+<p>보상으로 획득한 재료를 사용해 캐릭터와 동료를 성장시킬 수 있습니다.</p></div>
         </main>
     </div>
 
@@ -357,7 +140,7 @@
                 <button id="topBtn" type="button">맨 위로</button>
             </li>
             <li>
-                <div class="update-date">최종 수정일: 2026. 11. 28 09:31</div>
+                <div class="update-date">최종 수정일: 2026. 12. 20 15:39</div>
             </li>
         </ul>
     </div>
@@ -392,7 +175,33 @@
                     try { localStorage.setItem('theme', next); } catch (e) { }
                 });
             }
-
+            /* ---- 사이드바: 현재 섹션 + 하위 목차가 한 화면에 다 보이도록 목차를 자동 스크롤 ---- */
+            var spineEl = document.querySelector('.sidebar .spine');
+            function scrollSpineBy(delta, smooth) {
+                if (!spineEl || !delta) return;
+                spineEl.scrollTo({ top: spineEl.scrollTop + delta, behavior: smooth ? 'smooth' : 'auto' });
+            }
+            function revealActiveSection(smooth) {
+                if (!spineEl) return;
+                var row = spineEl.querySelector('.spine-row.active');
+                var item = row && row.closest('.spine-item');
+                if (!item) return;
+                var r = item.getBoundingClientRect(), s = spineEl.getBoundingClientRect();
+                if (!s.height) return;
+                var pad = 8, delta = 0;
+                if (r.bottom > s.bottom - pad) delta = Math.min(r.bottom - s.bottom + pad, r.top - s.top); // 하위 목차 끝이 보이게 (섹션 제목이 위로 잘리지 않는 선까지만)
+                else if (r.top < s.top) delta = r.top - s.top;
+                scrollSpineBy(delta, smooth);
+            }
+            function keepSubLinkVisible(link) {
+                if (!spineEl || !link) return;
+                var r = link.getBoundingClientRect(), s = spineEl.getBoundingClientRect();
+                if (!s.height) return;
+                if (r.bottom > s.bottom - 8) scrollSpineBy(r.bottom - s.bottom + 8, true);
+                else if (r.top < s.top + 8) scrollSpineBy(r.top - s.top - 8, true);
+            }
+            revealActiveSection(false);
+            window.addEventListener('load', function () { revealActiveSection(false); });
             /* ---- 모바일 드로어 ---- */
             var drawerBtn = document.getElementById('drawerToggle');
             var drawerCloseBtn = document.getElementById('drawerClose');
@@ -401,6 +210,7 @@
                 document.body.classList.toggle('drawer-open', open);
                 if (scrim) scrim.hidden = !open;
                 if (drawerBtn) drawerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (open) revealActiveSection(false);
             }
             if (drawerBtn) drawerBtn.addEventListener('click', function () {
                 setDrawer(!document.body.classList.contains('drawer-open'));
@@ -437,11 +247,15 @@
                         current = headings[i];
                     }
                 }
+                var de = document.documentElement;
+                if (de.scrollHeight - de.clientHeight > 8 && (window.pageYOffset || de.scrollTop) + de.clientHeight >= de.scrollHeight - 4) current = headings[headings.length - 1];
                 var id = current ? current.getAttribute('id') : null;
                 if (id === activeId) return;
                 activeId = id;
                 tocLinks.forEach(function (link) {
-                    link.classList.toggle('active', !!id && link.getAttribute('href') === '#' + id);
+                    var on = !!id && link.getAttribute('href') === '#' + id;
+                    link.classList.toggle('active', on);
+                    if (on) keepSubLinkVisible(link);
                 });
                 if (crumbCurrent) {
                     crumbCurrent.textContent = current ? current.textContent.trim() : '';
@@ -498,7 +312,16 @@
                 if (chunks) return Promise.resolve();
                 return fetch('search-index.json').then(function (r) { return r.json(); })
                     .then(function (data) { chunks = data; })
-                    .catch(function () { chunks = []; });
+                    .catch(function () {
+                        // file:// 로 직접 열었을 때 등 fetch 가 막히면 <script> 로 불러온다
+                        return new Promise(function (resolve) {
+                            var sc = document.createElement('script');
+                            sc.src = 'search-index.js';
+                            sc.onload = function () { chunks = window.__SEARCH_INDEX || []; resolve(); };
+                            sc.onerror = function () { chunks = []; resolve(); };
+                            document.head.appendChild(sc);
+                        });
+                    });
             }
             function openSearch() {
                 if (!dialog || typeof dialog.showModal !== 'function') return;
@@ -597,45 +420,36 @@
             /* ---- 맨 위로 ---- */
             var topBtn = document.getElementById('topBtn');
             if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+            /* ---- 모바일: 아래로 스크롤하면 상단 버튼(☰/테마) 숨김, 위로 올리면 표시 ---- */
+            (function () {
+                var lastY = window.pageYOffset || 0, ticking = false;
+                function update() {
+                    var y = window.pageYOffset || 0, d = y - lastY;
+                    if (y < 80) document.body.classList.remove('ui-hide');          // 맨 위 근처에서는 항상 표시
+                    else if (d > 8) document.body.classList.add('ui-hide');          // 아래로
+                    else if (d < -8) document.body.classList.remove('ui-hide');      // 위로
+                    if (Math.abs(d) > 8 || y < 80) lastY = y;
+                    ticking = false;
+                }
+                window.addEventListener('scroll', function () {
+                    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+                }, { passive: true });
+            })();
         })();
     </script>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-    // 1. 이미지 경로만 배열로 관리 (파일명이 곧 직업명)
-    const supporters = [
-        "images/class/b/바드.png",
-        "images/class/b/홀리나이트.png",
-        "images/class/b/도화가.png",
-        "images/class/b/발키리.png"
-    ];
+    // 직업 이미지: images/class/ 아래 폴더 b(서포터), a(딜러). 파일명이 곧 직업명
+    const supporters = ["바드", "홀리나이트", "도화가", "발키리"]
+        .map(n => `images/class/b/${n}.webp`);
 
     const dealers = [
-        "images/class/a/가디언나이트.png",
-        "images/class/a/건슬링어.png",
-        "images/class/a/기공사.png",
-        "images/class/a/기상술사.png",
-        "images/class/a/데모닉.png",
-        "images/class/a/데빌헌터.png",
-        "images/class/a/디스트로이어.png",
-        "images/class/a/리퍼.png",
-        "images/class/a/배틀마스터.png",
-        "images/class/a/브레이커.png",
-        "images/class/a/블래스터.png",
-        "images/class/a/블레이드.png",
-        "images/class/a/서머너.png",
-        "images/class/a/소서리스.png",
-        "images/class/a/소울이터.png",
-        "images/class/a/스카우터.png",
-        "images/class/a/스트라이커.png",
-        "images/class/a/슬레이어.png",
-        "images/class/a/아르카나.png",
-        "images/class/a/워로드.png",
-        "images/class/a/인파이터.png",
-        "images/class/a/창술사.png",
-        "images/class/a/호크아이.png",
-        "images/class/a/환술사.png"
-    ];
+        "가디언나이트", "건슬링어", "기공사", "기상술사", "데모닉", "데빌헌터",
+        "디스트로이어", "리퍼", "배틀마스터", "브레이커", "블래스터", "블레이드",
+        "서머너", "소서리스", "소울이터", "스카우터", "스트라이커", "슬레이어",
+        "아르카나", "워로드", "인파이터", "창술사", "호크아이", "환수사"
+    ].map(n => `images/class/a/${n}.webp`);
 
     // 배너 랜더링 함수
     function renderBanner(containerId, list, count) {
@@ -659,16 +473,19 @@ document.addEventListener("DOMContentLoaded", function() {
         }).join("");
     }
 
-    // 실행 (서포터 4개, 딜러 4개 추출)
+    // 실행: 모바일(800px 이하)은 각 4개, PC는 서포터 4개 / 딜러 18개
+    const isMobile = window.matchMedia("(max-width: 800px)").matches;
     renderBanner("supporterbanner", supporters, 4);
-    renderBanner("dealerbanner", dealers, 18);
+    renderBanner("dealerbanner", dealers, isMobile ? 4 : 18);
 });
 </script>
 
-<!-- 이미지 확대용 모달 오버레이 -->
-<div id="imageModal" class="img-modal" onclick="closeImageModal()">
-  <span class="img-modal-close">&times;</span>
-  <img class="img-modal-content" id="modalImage" alt="확대된 이미지">
+
+<!-- 이미지 확대용 모달 오버레이 (두 손가락 확대 / 두 번 탭 / 끌어서 이동) -->
+<div id="imageModal" class="img-modal">
+  <span class="img-modal-close" id="imgModalClose" aria-label="닫기">&times;</span>
+  <img class="img-modal-content" id="modalImage" alt="확대된 이미지" draggable="false">
+  <div class="img-modal-hint">두 번 탭하거나 두 손가락으로 확대</div>
 </div>
 
 <script>
@@ -676,6 +493,8 @@ document.addEventListener("DOMContentLoaded", function() {
   document.addEventListener('DOMContentLoaded', () => {
     const images = document.querySelectorAll('main img, .content img');
     images.forEach(img => {
+      // 링크(사이트카드 등) 안의 이미지는 확대하지 않고 링크만 열리게 함
+      if (img.closest('a')) return;
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', () => {
         openImageModal(img.src);
@@ -683,24 +502,94 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   });
 
-  function openImageModal(src) {
-    const modal = document.getElementById('imageModal');
-    const modalImg = document.getElementById('modalImage');
-    modal.style.display = 'flex';
-    modalImg.src = src;
-    document.body.style.overflow = 'hidden'; // 배경 스크롤 방지
-  }
+  (function () {
+    var modal = document.getElementById('imageModal');
+    var img = document.getElementById('modalImage');
+    var closeBtn = document.getElementById('imgModalClose');
+    var MAX = 6, s = 1, tx = 0, ty = 0, pts = new Map(), pinch = null, drag = null, lastTap = 0, pushed = false;
 
-  function closeImageModal() {
-    const modal = document.getElementById('imageModal');
-    modal.style.display = 'none';
-    document.body.style.overflow = 'auto'; // 스크롤 원복
-  }
+    function apply() { img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')'; }
+    function clampPan() {
+      var mx = Math.max(0, (img.offsetWidth * s - window.innerWidth) / 2);
+      var my = Math.max(0, (img.offsetHeight * s - window.innerHeight) / 2);
+      tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+      if (s <= 1) { tx = 0; ty = 0; }
+    }
+    // (cx, cy) 화면 좌표 지점이 제자리에 있도록 배율 변경
+    function zoomAt(ns, cx, cy) {
+      ns = Math.max(1, Math.min(MAX, ns));
+      var ox = cx - window.innerWidth / 2, oy = cy - window.innerHeight / 2, r = ns / s;
+      tx = ox - (ox - tx) * r; ty = oy - (oy - ty) * r; s = ns; clampPan(); apply();
+    }
+    function reset() { s = 1; tx = 0; ty = 0; pts.clear(); pinch = null; drag = null; apply(); }
+    function hide() { modal.style.display = 'none'; document.body.style.overflow = 'auto'; reset(); }
+
+    window.openImageModal = function (src) {
+      reset(); img.src = src; modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden'; // 배경 스크롤 방지
+      try { history.pushState({ imgModal: 1 }, ''); pushed = true; } catch (e) { pushed = false; }   // 모바일 '뒤로가기'로 닫기
+      var h = modal.querySelector('.img-modal-hint'); if (h) { h.style.animation = 'none'; void h.offsetWidth; h.style.animation = ''; }
+    };
+    window.closeImageModal = function () {
+      if (modal.style.display !== 'flex') return;
+      if (pushed) { pushed = false; history.back(); } else hide();
+    };
+    window.addEventListener('popstate', function () { if (modal.style.display === 'flex') { pushed = false; hide(); } });
+
+    closeBtn.addEventListener('click', function (e) { e.stopPropagation(); closeImageModal(); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) closeImageModal(); });   // 어두운 배경을 누르면 닫기
+
+    img.addEventListener('pointerdown', function (e) {
+      img.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, t: Date.now(), type: e.pointerType });
+      if (pts.size === 2) {
+        var a = Array.from(pts.values()); drag = null;
+        pinch = { d: Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y), s: s };
+      } else if (pts.size === 1) drag = { x: e.clientX, y: e.clientY, tx: tx, ty: ty };
+    });
+    img.addEventListener('pointermove', function (e) {
+      var p = pts.get(e.pointerId); if (!p) return; p.x = e.clientX; p.y = e.clientY;
+      if (pts.size === 2 && pinch) {
+        var a = Array.from(pts.values()), d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
+        zoomAt(pinch.s * d / pinch.d, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2);
+      } else if (pts.size === 1 && drag && s > 1) {
+        tx = drag.tx + (e.clientX - drag.x); ty = drag.ty + (e.clientY - drag.y); clampPan(); apply();
+      }
+    });
+    function end(e) {
+      var p = pts.get(e.pointerId); if (!p) return; pts.delete(e.pointerId);
+      var moved = Math.hypot(p.x - p.sx, p.y - p.sy) > 8, quick = Date.now() - p.t < 350;
+      if (pts.size < 2) pinch = null;
+      if (pts.size === 1) { var q = Array.from(pts.values())[0]; drag = { x: q.x, y: q.y, tx: tx, ty: ty }; } else drag = null;
+      if (e.type !== 'pointerup' || moved || !quick || pts.size) return;
+      if (p.type === 'mouse') { if (s === 1) closeImageModal(); return; }      // PC: 이미지를 한 번 누르면 닫기 (기존 동작)
+      var now = Date.now();
+      if (now - lastTap < 300) { lastTap = 0; if (s > 1) { s = 1; tx = 0; ty = 0; apply(); } else zoomAt(2.5, e.clientX, e.clientY); }   // 두 번 탭: 확대/원래대로
+      else lastTap = now;
+    }
+    img.addEventListener('pointerup', end); img.addEventListener('pointercancel', end);
+    modal.addEventListener('wheel', function (e) { e.preventDefault(); zoomAt(s * (e.deltaY < 0 ? 1.2 : 1 / 1.2), e.clientX, e.clientY); }, { passive: false });
+  })();
 
   // ESC 키 누르면 모달 닫기
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeImageModal();
   });
+
+  // 모바일: PC 폭에 맞춰 넣어 둔 문장 중간의 줄바꿈(<br>)을 공백으로 바꿔서 화면 폭에 맞게 자연스럽게 줄바꿈
+  //  - 유지하는 경우: 연속 <br>(문단 나눔), 짧은 줄 뒤, 다음 줄이 목록 기호/번호로 시작, 표 안, <br class="keep">
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.matchMedia('(max-width: 800px)').matches) return;
+    var LIST_START = /^(?:[•·\-–—※▶▷▪■□◆◇○●★☆▲△▼▽→⇒\[(]|[①-⑳]|\d+[.)]|[가-하][.)])/;
+    document.querySelectorAll('main p br, main li br, main blockquote br').forEach(function (br) {
+      if (br.classList.contains('keep') || br.closest('td, th, pre, code')) return;
+      var p = br.previousSibling, n = br.nextSibling;
+      if (!p || !n || p.nodeName === 'BR' || n.nodeName === 'BR') return;
+      var pt = (p.textContent || '').trim(), nt = (n.textContent || '').replace(/^\s+/, '');
+      if (pt.length < 10 || !nt || LIST_START.test(nt)) return;
+      br.replaceWith(document.createTextNode(' '));
+    });
+  });
+
   /* ---- 접고 펴는 카드 (.card.fold) : _scripts.html 의 기존 IIFE 안, 테마 토글 위쪽 등에 붙여넣기 ---- */
 document.documentElement.classList.add('fold-ready');
 /* ---- 카드 전체 접기/펴기 버튼 (맨 위로 버튼 위에 자동 추가, 접기카드가 없는 페이지에선 안 나타남) ---- */
@@ -774,7 +663,293 @@ syncFoldAll();
 })();
 
 </script>
+<script>
+/* ---- 모바일 하단 바: 이전 섹션 / (카드 접기) / 맨 위로 / 다음 섹션 ----
+   사이드바 목차(.spine-row) 순서에서 이전·다음을 찾으므로 빌더 수정이 필요 없다.
+   _scripts.html 파일의 맨 끝에 붙여넣기. 카드 접기 버튼은 위 스크립트가 먼저 넣어 둔다. */
+(function () {
+    var list = document.querySelector('.fixed-bottom-ui ul');
+    var top = document.getElementById('topBtn');
+    if (!list || !top) return;
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.sidebar .spine-row'));
+    var idx = rows.findIndex(function (r) { return r.classList.contains('active'); });
+    // 소개 페이지(idx=-1)는 이전 없음 / 다음=첫 섹션, 첫 섹션의 이전=첫 화면
+    var prev = idx > 0 ? rows[idx - 1] : null;
+    var next = idx < rows.length - 1 ? rows[idx + 1] : null;
+    var prevHref = prev ? prev.getAttribute('href') : (idx === 0 ? 'index.html' : null);
+    function labelOf(r, fallback) {
+        var l = r && r.querySelector('.spine-label');
+        return l ? l.textContent.trim() : fallback;
+    }
+    function make(cls, text, href, title) {
+        var li = document.createElement('li');
+        var el = document.createElement(href ? 'a' : 'span');
+        el.className = 'fb-nav ' + cls; el.textContent = text;
+        if (href) { el.href = href; el.title = title; el.setAttribute('aria-label', title); }
+        else el.setAttribute('aria-disabled', 'true');
+        li.appendChild(el); return li;
+    }
+    list.insertBefore(make('fb-prev', '이전', prevHref, '이전: ' + (prev ? labelOf(prev) : '첫 화면')), list.firstChild);
+    // 접기 카드가 없는 페이지: 카드 접기 자리에 비활성(회색) 버튼을 둔다
+    if (!document.getElementById('foldAllBtn')) {
+        var off = make('fb-fold', '카드 접기', null, '');
+        list.insertBefore(off, list.firstChild.nextSibling);
+    }
+    var topLi = top.closest('li');
+    topLi.parentNode.insertBefore(make('fb-next', '다음', next ? next.getAttribute('href') : null, '다음: ' + labelOf(next, '')), topLi.nextSibling);
+})();
+</script>
+<script>
+/* ---- 모바일 추가 기능: 이미지 그리드 위치 점 + 글씨 크기 5단계 ----
+   _scripts.html 파일의 맨 끝에 붙여넣기. */
+(function () {
+    /* 1) 이미지·사이트 카드 그리드 스와이프: 현재 장을 점으로 표시 (2장 이상일 때만) */
+    function initDots() {
+        document.querySelectorAll('main .img-grid, main .site-card-grid').forEach(function (g) {
+            var imgs = g.querySelectorAll(g.classList.contains('site-card-grid') ? 'a.site-card' : 'img');
+            if (imgs.length < 2 || g.nextElementSibling && g.nextElementSibling.classList.contains('swipe-dots')) return;
+            var dots = document.createElement('div');
+            dots.className = 'swipe-dots';
+            var many = imgs.length > 7;                       // 8장 이상이면 점 대신 '3 / 9' 숫자
+            if (many) dots.innerHTML = '<span class="swipe-dots-num"></span>';
+            else dots.innerHTML = Array.prototype.map.call(imgs, function () { return '<i></i>'; }).join('');
+            g.parentNode.insertBefore(dots, g.nextSibling);
+            var is = dots.querySelectorAll('i'), num = dots.querySelector('.swipe-dots-num');
+            function sync() {
+                var left = g.scrollLeft, best = 0, bd = 1e9;
+                Array.prototype.forEach.call(imgs, function (im, i) {
+                    var d = Math.abs(im.offsetLeft - g.offsetLeft - parseFloat(getComputedStyle(g).paddingLeft) - left);
+                    if (d < bd) { bd = d; best = i; }
+                });
+                if (g.scrollLeft + g.clientWidth >= g.scrollWidth - 2) best = imgs.length - 1;   // 끝까지 넘겼으면 마지막
+                is.forEach(function (d, i) { d.classList.toggle('on', i === best); });
+                if (num) num.textContent = (best + 1) + ' / ' + imgs.length;
+            }
+            g.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
+            sync();
+        });
+    }
+    initDots();
 
+    /* 2) 글씨 크기: html[data-fs="0..4"] (기본 1), 선택값은 이 기기에 저장 */
+    var LABELS = [13, 15, 17, 19, 22];
+    var cur = 1;
+    try { var s = parseInt(localStorage.getItem('fs'), 10); if (s >= 0 && s <= 4) cur = s; } catch (e) { }
+    var root = document.documentElement;
+    function apply(n, save) {
+        cur = n;
+        if (n === 1) root.removeAttribute('data-fs'); else root.setAttribute('data-fs', String(n));
+        panel.querySelectorAll('button').forEach(function (b, i) { b.classList.toggle('on', i === n); b.setAttribute('aria-pressed', i === n ? 'true' : 'false'); });
+        if (save) { try { localStorage.setItem('fs', String(n)); } catch (e) { } }
+    }
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'fs-btn'; btn.setAttribute('aria-label', '글씨 크기 조절'); btn.textContent = 'Aa';
+    var panel = document.createElement('div');
+    panel.className = 'fs-panel'; panel.setAttribute('role', 'group'); panel.setAttribute('aria-label', '글씨 크기');
+    ['아주 작게', '작게(기본)', '크게', '더 크게', '아주 크게'].forEach(function (t, i) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = '가'; b.title = t; b.setAttribute('aria-label', '글씨 크기: ' + t);
+        b.style.fontSize = LABELS[i] + 'px';
+        b.addEventListener('click', function () { apply(i, true); });
+        panel.appendChild(b);
+    });
+    btn.addEventListener('click', function (e) { e.stopPropagation(); panel.classList.toggle('open'); });
+    document.addEventListener('click', function (e) { if (!panel.contains(e.target)) panel.classList.remove('open'); });
+    window.addEventListener('scroll', function () { panel.classList.remove('open'); }, { passive: true });
+    document.body.appendChild(btn); document.body.appendChild(panel);
+    apply(cur, false);
+})();
+</script>
+
+<script>
+/* ---- 상단 바(섹션 이름 / 현재 소제목) + 목차 버튼 (sidebar_collapse_script.html 을 대체) ----
+   _scripts.html 파일의 맨 끝에 붙여넣기. 기존 sidebar_collapse_script 는 지우세요.
+   - 800px 이하(모바일): 목차 버튼 = 기존 드로어 열기/닫기
+   - 801px 이상: 목차 버튼 = 접기/펴기(본문이 밀림, 상태 저장). 접힌 상태에서 버튼에 마우스를 올리면 목차가 겹쳐서 잠깐 보임 */
+(function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('drawerToggle');
+    if (!toggle) return;
+    var desk = window.matchMedia('(min-width: 801px)');
+    var fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    try { if (localStorage.getItem('sideCollapsed') === '1') root.classList.add('side-collapsed'); } catch (e) { }
+
+    /* 바 만들기 */
+    var bar = document.createElement('div');
+    bar.className = 'topbar'; bar.id = 'topBar';
+    bar.innerHTML = '<div class="tb-title"><span class="tb-sec"></span><span class="tb-sub"></span></div>';
+    /* .container 안에 넣어야 목차(드로어)·버튼과 같은 층에서 겹침 순서가 맞는다 */
+    var host = document.querySelector('.container') || document.body;
+    host.insertBefore(bar, host.firstChild);
+    var title = bar.querySelector('.tb-title'), secEl = bar.querySelector('.tb-sec'), subEl = bar.querySelector('.tb-sub');
+
+    var row = document.querySelector('.spine-row.active');
+    var secText;
+    if (row) {
+        var bd = row.querySelector('.spine-badge'), lb = row.querySelector('.spine-label');
+        secText = ((bd ? bd.textContent.trim() + ' ' : '') + (lb ? lb.textContent.trim() : '')).trim();
+    }
+    if (!secText) secText = (document.title || '').split(/\s[|·\-–—]\s/)[0].trim();
+    secEl.textContent = secText;
+
+    /* 지금 읽는 소제목 */
+    var heads = Array.prototype.slice.call(document.querySelectorAll('main.main-content h2[id]'));
+    var cur = null, ticking = false;
+    function syncSub() {
+        ticking = false;
+        var limit = bar.offsetHeight + 40, c = null;
+        for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top <= limit) c = heads[i]; }
+        /* 페이지 맨 아래까지 내렸는데 마지막 카드가 짧아서 기준선까지 못 올라오는 경우: 마지막 소제목을 현재 위치로 */
+        var de = document.documentElement;
+        if (heads.length && de.scrollHeight - de.clientHeight > 8 && (window.pageYOffset || de.scrollTop) + de.clientHeight >= de.scrollHeight - 4) c = heads[heads.length - 1];
+        if (c === cur) return;
+        cur = c;
+        var t = c ? c.textContent.replace(/\s+/g, ' ').trim() : '';
+        subEl.textContent = t; title.classList.toggle('has-sub', !!t);
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(syncSub); } }, { passive: true });
+    window.addEventListener('resize', syncSub, { passive: true });
+    syncSub();
+
+    /* 목차 버튼 (801px 이상: 접기/펴기) */
+    function sync() { if (desk.matches) toggle.setAttribute('aria-expanded', root.classList.contains('side-collapsed') ? 'false' : 'true'); }
+    toggle.addEventListener('click', function (e) {
+        if (!desk.matches) return;                             // 모바일은 기존 드로어 코드가 처리
+        e.stopImmediatePropagation(); e.preventDefault();
+        var c = !root.classList.contains('side-collapsed');
+        root.classList.toggle('side-collapsed', c);
+        root.classList.remove('side-peek');
+        try { localStorage.setItem('sideCollapsed', c ? '1' : '0'); } catch (er) { }
+        setTimeout(function () { document.body.classList.remove('drawer-open'); }, 0);   // 기존 드로어 코드가 먼저 실행됐을 경우 대비
+        sync();
+    }, true);
+
+    /* 마우스를 올리면 겹쳐서 보기 (마우스가 있는 기기에서만) */
+    var sidebar = document.querySelector('.sidebar'), tIn = null, tOut = null;
+    function peekOn() { clearTimeout(tOut); if (!tIn) tIn = setTimeout(function () { tIn = null; if (desk.matches && root.classList.contains('side-collapsed')) root.classList.add('side-peek'); }, 150); }
+    function peekOff() { clearTimeout(tIn); tIn = null; clearTimeout(tOut); tOut = setTimeout(function () { root.classList.remove('side-peek'); }, 250); }
+    function keep() { clearTimeout(tOut); }
+    if (sidebar) {
+        toggle.addEventListener('mouseenter', function () { if (fine.matches) peekOn(); });
+        toggle.addEventListener('mouseleave', function () { if (fine.matches) peekOff(); });
+        sidebar.addEventListener('mouseenter', function () { if (fine.matches) keep(); });
+        sidebar.addEventListener('mouseleave', function () { if (fine.matches) peekOff(); });
+    }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') root.classList.remove('side-peek'); });
+    var onMq = function () { root.classList.remove('side-peek'); if (desk.matches) { document.body.classList.remove('drawer-open'); var sc = document.getElementById('drawerScrim'); if (sc) sc.hidden = true; } sync(); };
+    if (desk.addEventListener) desk.addEventListener('change', onMq); else desk.addListener(onMq);
+    sync();
+})();
+</script>
+<style id="site-events-css">
+.ev-rail,.ev-btn{display:none}
+@media (min-width:801px){
+  :root{--ev-w:340px}
+  /* 상단 바 오른쪽의 '진행 중인 이벤트' 버튼 (바 안에 들어간 납작한 버튼) */
+  .ev-btn{display:inline-flex;align-items:center;gap:7px;flex:none;margin-left:auto;height:var(--ctl-size,36px);padding:0 10px;border:0;border-radius:8px;background:transparent;
+    color:var(--text);font-family:var(--font-body);font-size:.85rem;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .ev-btn::before{content:"";width:18px;height:18px;background:currentColor;
+    -webkit-mask:var(--ico-gift) center/contain no-repeat;mask:var(--ico-gift) center/contain no-repeat}
+  .ev-btn:active,.ev-btn[aria-pressed="true"]{background:var(--surface-2)}
+  .ev-n{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--surface-2);color:var(--text-muted);font-size:.72rem;line-height:18px;text-align:center}
+  .ev-btn[aria-pressed="true"] .ev-n{background:var(--surface);}
+  /* 오른쪽 패널: 바 아래부터 화면 끝까지, 테두리만 있는 평평한 패널 */
+  .ev-rail{display:flex;flex-direction:column;position:fixed;top:var(--bar-h,44px);right:0;bottom:0;width:var(--ev-w);z-index:30;
+    background:var(--surface);border-left:1px solid var(--border);
+    visibility:hidden;transform:translateX(100%);transition:transform .2s ease,visibility 0s linear .2s}
+  html.ev-open .ev-rail{visibility:visible;transform:none;transition:transform .2s ease}
+  .ev-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 12px 10px 16px}
+  .ev-head b{font-size:.9rem;color:var(--text)}
+  .ev-x{flex:none;width:28px;height:28px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--text-muted);cursor:pointer;
+    -webkit-mask:none;position:relative}
+  .ev-x::before{content:"";position:absolute;inset:0;margin:auto;width:16px;height:16px;background:currentColor;
+    -webkit-mask:var(--ico-x) center/contain no-repeat;mask:var(--ico-x) center/contain no-repeat}
+  .ev-x:active{background:var(--surface-2)}
+  .ev-list{display:flex;flex-direction:column;gap:10px;flex:1;min-height:0;overflow-y:auto;padding:2px 16px 20px;
+    scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+  .ev-list::-webkit-scrollbar{width:6px}
+  .ev-list::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+  /* 열려 있는 동안 오른쪽 아래 '맨 위로' 상자는 패널 왼쪽으로 */
+  html.ev-open:has(#evRail) .fixed-bottom-ui{right:calc(var(--ev-w) + var(--sp-5))}
+}
+@media (min-width:801px) and (max-width:1499px){
+  html.ev-open .ev-rail{box-shadow:-8px 0 24px rgba(0,0,0,.18)}      /* 폭이 좁으면 본문을 밀지 않고 위에 겹침 */
+}
+@media (min-width:1500px){
+  html.ev-open:has(#evRail){--right-w:var(--ev-w)}                    /* 본문이 (목차·패널을 뺀) 남은 영역의 가운데로 */
+}
+@media (max-width:800px){.ev-rail,.ev-btn{display:none!important}}
+:root{--ico-gift:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='8' width='18' height='4' rx='1'/%3E%3Cpath d='M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7'/%3E%3Cpath d='M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5'/%3E%3C/svg%3E");
+  --ico-x:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E")}
+.ev-card{position:relative;display:block;flex:none;border:1px solid var(--border);border-radius:6px;overflow:hidden;
+  background:var(--surface-2,var(--surface));text-decoration:none}
+.ev-card img{display:block;width:100%!important;max-width:none!important;height:auto;aspect-ratio:16 / 9;object-fit:cover;cursor:pointer}
+.ev-card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(6,10,20,.88) 0%,rgba(6,10,20,.55) 28%,rgba(6,10,20,0) 60%)}
+.ev-meta{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;padding:8px 10px}
+.ev-title{flex:1;min-width:0;font-size:.78rem;font-weight:700;line-height:1.3;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.ev-date{flex:none;font-size:.7rem;color:rgba(255,255,255,.88);white-space:nowrap;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+</style>
+<aside class="ev-rail" id="evRail" aria-label="진행 중인 이벤트"><div class="ev-head"><b>진행 중인 이벤트</b><button type="button" class="ev-x" id="evClose" aria-label="닫기"></button></div><div class="ev-list"><a class="ev-card" href="https://lostark.game.onstove.com/Promotion/Reservation/261202" target="_blank" rel="noopener noreferrer" data-start="2026-12-02T06:00:00" data-end="2026-12-23T06:00:00" title="로스트아크 &lt;신들의 전쟁&gt; 사전등록"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/banner/2026/13c839333fee4ce7973044aa9a9c8f4c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ev-meta"><span class="ev-title">로스트아크 &lt;신들의 전쟁&gt; 사전등록</span><span class="ev-date">12.02 ~ 12.23</span></span></a><a class="ev-card" href="https://lostark.game.onstove.com/Event/Package/261202" target="_blank" rel="noopener noreferrer" data-start="2026-12-02T06:00:00" data-end="2027-01-13T06:00:00" title="겨울의 추억 패키지"><img src="https://cdn-lostark.game.onstove.com/uploadfiles/banner/2026/04968eb485504131891f902d5700e657.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ev-meta"><span class="ev-title">겨울의 추억 패키지</span><span class="ev-date">12.02 ~ 01.13</span></span></a></div></aside>
+<script>(function(){var r=document.getElementById('evRail');if(!r)return;
+var now=Date.now(),n=0;
+r.querySelectorAll('.ev-card').forEach(function(c){var s=Date.parse(c.getAttribute('data-start')+'+09:00'),e=Date.parse(c.getAttribute('data-end')+'+09:00');
+if((isNaN(s)||s<=now)&&(isNaN(e)||e>=now)){n++}else{c.remove()}});
+if(!n){r.remove();return}
+var root=document.documentElement,btn=null;
+function set(o,save){root.classList.toggle('ev-open',o);if(btn)btn.setAttribute('aria-pressed',o?'true':'false');if(save){try{localStorage.setItem('evOpen',o?'1':'0')}catch(e){}}}
+function mk(){var bar=document.getElementById('topBar');if(!bar||btn)return;
+btn=document.createElement('button');btn.type='button';btn.id='evBtn';btn.className='ev-btn';btn.setAttribute('aria-pressed','false');
+btn.innerHTML='<span>진행 중인 이벤트</span><span class="ev-n">'+n+'</span>';
+btn.addEventListener('click',function(){set(!root.classList.contains('ev-open'),true)});bar.appendChild(btn);set(root.classList.contains('ev-open'),false)}
+try{if(localStorage.getItem('evOpen')==='1')root.classList.add('ev-open')}catch(e){}
+document.getElementById('evClose').addEventListener('click',function(){set(false,true)});
+mk();if(!btn){window.addEventListener('load',mk)}})();</script>
+<style id="site-notice-css">
+#site-notice{--n-bg:var(--surface,#fff);--n-head:#EAF6F9;--n-line:var(--border,#CFE8ED);--n-acc:var(--accent,#0E7C90);--n-acc-h:var(--accent-hover,#0B6072);--n-on:#fff;--n-text:var(--text,#10242C);--n-muted:var(--text-muted,#4C7A8C);--n-box:#EFF8FA;--n-box-line:#BFE1E8;--n-box-t:#0B6072;--n-w-box:#FFF6E0;--n-w-line:#EBCB7A;--n-w-t:#8A5A00;--n-sec:#F1F8FA;--n-veil:rgba(16,36,44,.5);--n-shadow:0 18px 50px rgba(16,36,44,.3);
+position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:16px;background:var(--n-veil);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+html[data-theme="dark"] #site-notice{--n-bg:#121826;--n-head:#161E2E;--n-line:rgba(94,234,212,.2);--n-acc:#5EEAD4;--n-acc-h:#99F6E4;--n-on:#0A0E1A;--n-text:#E6EDF3;--n-muted:#8FA3B5;--n-box:rgba(94,234,212,.07);--n-box-line:rgba(94,234,212,.28);--n-box-t:#5EEAD4;--n-w-box:rgba(245,185,66,.09);--n-w-line:rgba(245,185,66,.4);--n-w-t:#F5B942;--n-sec:#1B2438;--n-veil:rgba(4,7,14,.72);--n-shadow:0 0 0 1px rgba(94,234,212,.1),0 18px 60px rgba(0,0,0,.65)}
+#site-notice.on{display:flex;animation:nfade .18s ease-out}
+#site-notice .nb{width:min(460px,100%);max-height:88vh;display:flex;flex-direction:column;background:var(--n-bg);color:var(--n-text);border:1px solid var(--n-line);border-radius:14px;box-shadow:var(--n-shadow);overflow:hidden;font-family:var(--font-body,system-ui,sans-serif);animation:nrise .22s cubic-bezier(.2,.8,.2,1)}
+#site-notice .nh{display:flex;align-items:center;gap:10px;padding:14px 16px 14px 20px;background:var(--n-head);border-bottom:1px solid var(--n-line)}
+#site-notice h2{flex:1;margin:0;padding:0;border:0;background:none;font-family:inherit;font-size:1.05rem;line-height:1.4;font-weight:700;color:var(--n-acc);letter-spacing:-.01em}
+#site-notice .x{flex:none;width:30px;height:30px;padding:0;border:0;border-radius:8px;background:none;color:var(--n-muted);font-size:20px;line-height:1;cursor:pointer}
+#site-notice .x:hover{background:var(--n-sec);color:var(--n-text)}
+#site-notice .nm{padding:16px 18px 4px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+#site-notice .bx{padding:14px 16px;border:1px solid var(--n-box-line);border-radius:10px;background:var(--n-box);font-size:.92rem;line-height:1.75}
+#site-notice .bx.warn{background:var(--n-w-box);border-color:var(--n-w-line)}
+#site-notice .bx h3{margin:0 0 8px;padding:0;border:0;background:none;font-family:inherit;font-size:1rem;line-height:1.4;font-weight:700;color:var(--n-box-t)}
+#site-notice .bx.warn h3{color:var(--n-w-t)}
+#site-notice .bx p{margin:0 0 8px}
+#site-notice .bx p:last-child,#site-notice .bx ul:last-child{margin-bottom:0}
+#site-notice .bx ul{margin:0 0 8px;padding:0;list-style:none}
+#site-notice .bx li{position:relative;margin:0 0 4px;padding-left:16px}
+#site-notice .bx li::before{content:"";position:absolute;left:2px;top:.75em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.6}
+#site-notice .bx b{font-weight:700}
+#site-notice .nf{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 18px 18px}
+#site-notice .nf button{font:inherit;font-family:inherit;font-size:.9rem;font-weight:700;padding:12px 8px;border-radius:10px;cursor:pointer;transition:background .15s,border-color .15s,transform .05s}
+#site-notice .nf button:active{transform:translateY(1px)}
+#site-notice button:focus-visible{outline:2px solid var(--n-acc);outline-offset:2px}
+#site-notice .ok{border:1px solid var(--n-acc);background:var(--n-acc);color:var(--n-on)}
+#site-notice .ok:hover{background:var(--n-acc-h);border-color:var(--n-acc-h)}
+#site-notice .never{border:1px solid var(--n-line);background:var(--n-sec);color:var(--n-text)}
+#site-notice .never:hover{border-color:var(--n-acc)}
+@keyframes nfade{from{opacity:0}to{opacity:1}}
+@keyframes nrise{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#site-notice.on,#site-notice .nb{animation:none}}
+</style><div id="site-notice" role="dialog" aria-modal="true" aria-label="공지"><div class="nb"><div class="nh"><h2>🔔 2부 업데이트 이후 내용 최신화 안내</h2><button type="button" class="x" aria-label="닫기">&times;</button></div><div class="nm"><div class="bx"><p>현재 2부 업데이트가 아직 진행되지 않아서 쇼케이스 내용을 바탕으로 작성하다보니 실제 업데이트와 틀린 부분이 있을 수 있습니다.</p><p>2부 업데이트 이후 새로 가이드를 만들어 배포할 예정이니 자세한 내용은 그걸 참고해주세요.</p></div></div><div class="nf"><button type="button" class="ok">확인</button><button type="button" class="never">다시 보지 않기</button></div></div></div><script>(function(){
+var N={"id": "mxvf1i17", "expires": "2026-12-31"},K='lostark-guide:notice:'+N.id,box=document.getElementById('site-notice');
+function get(s,k){try{return window[s].getItem(k)}catch(e){return null}}
+function set(s,k){try{window[s].setItem(k,'1')}catch(e){}}
+if(!box||get('localStorage',K)||get('sessionStorage',K))return;
+if(N.expires){var t=new Date();var d=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);if(d>N.expires)return;}
+function close(){box.classList.remove('on');document.removeEventListener('keydown',esc);}
+function esc(e){if(e.key==='Escape'){set('sessionStorage',K);close();}}
+box.classList.add('on');document.addEventListener('keydown',esc);
+var c=function(){set('sessionStorage',K);close();};box.querySelector('.ok').onclick=c;box.querySelector('.x').onclick=c;box.addEventListener('mousedown',function(e){if(e.target===box)c();});
+box.querySelector('.never').onclick=function(){set('localStorage',K);set('sessionStorage',K);close();};
+})();</script>
 </body>
 
 </html>
